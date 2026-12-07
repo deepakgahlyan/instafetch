@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T15:53:02.177Z",
+  "generatedAt": "2026-12-07T19:57:09.902Z",
   "totalOpportunities": 500,
-  "qualified": 319,
+  "qualified": 324,
   "outreachDrafts": 43,
   "sent": 23,
   "linked": 0,
   "submissionQueue": 21,
   "byOpportunityType": {
     "resource-page": {
-      "opportunities": 339,
+      "opportunities": 342,
       "linked": 0,
       "avgQuality": 74,
       "linkRate": 0
@@ -32,9 +32,9 @@
       "linkRate": 0
     },
     "broken-link-candidate": {
-      "opportunities": 17,
+      "opportunities": 14,
       "linked": 0,
-      "avgQuality": 57,
+      "avgQuality": 58,
       "linkRate": 0
     }
   },

@@ -1,5 +1,24 @@
 [
   {
+    "url": "https://socialbee.com/blog/instagram-tools",
+    "domain": "socialbee.com",
+    "to": "hello@socialbee.com",
+    "subject": "A possible addition to “The Top 10+ Best Instagram Tools to Help Your Business Grow”",
+    "body": "Hi there,\n\nYour “The Top 10+ Best Instagram Tools to Help Your Business Grow” caught my attention because it already covers tools in this space.\n\nIf you are revisiting the article, InstaFetch could be a relevant addition for readers looking for a straightforward web-based option: https://www.instafetch.app.\n\nNo pressure if it isn't a match for the page.\n\nThanks,\nInstaFetch",
+    "personalization": {
+      "targetDomain": "socialbee.com",
+      "articleTitle": "The Top 10+ Best Instagram Tools to Help Your Business Grow",
+      "opportunityType": "resource-page",
+      "variationSeed": 353349213,
+      "generatedFromTarget": true
+    },
+    "createdAt": "2026-12-10T23:04:43.891Z",
+    "sent": false,
+    "contactSource": "public-site-or-search",
+    "contactCheckedAt": "2026-12-04T15:05:13.275Z",
+    "sendError": "[{\"code\":10208,\"message\":\"email.sending.error.email.recipient_plan_restricted\"}]"
+  },
+  {
     "url": "https://computerguidehub.com/best-instagram-downloaders",
     "domain": "computerguidehub.com",
     "to": "computerguidehub.com@gmail.com",

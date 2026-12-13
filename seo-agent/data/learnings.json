@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:29:18.017Z",
+  "generatedAt": "2026-12-13T21:56:53.492Z",
   "totalOpportunities": 500,
   "qualified": 364,
   "outreachDrafts": 46,
@@ -8,7 +8,7 @@
   "submissionQueue": 26,
   "byOpportunityType": {
     "resource-page": {
-      "opportunities": 368,
+      "opportunities": 370,
       "linked": 0,
       "avgQuality": 75,
       "linkRate": 0
@@ -20,7 +20,7 @@
       "linkRate": 0
     },
     "editorial-mention": {
-      "opportunities": 67,
+      "opportunities": 65,
       "linked": 0,
       "avgQuality": 69,
       "linkRate": 0

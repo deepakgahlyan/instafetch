@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-16T02:32:50.711Z",
+  "generatedAt": "2026-12-16T17:28:12.341Z",
   "totalOpportunities": 500,
-  "qualified": 366,
+  "qualified": 369,
   "outreachDrafts": 45,
   "sent": 23,
   "linked": 0,
-  "submissionQueue": 26,
+  "submissionQueue": 27,
   "byOpportunityType": {
     "resource-page": {
-      "opportunities": 368,
+      "opportunities": 374,
       "linked": 0,
       "avgQuality": 75,
       "linkRate": 0
     },
     "directory-submission": {
-      "opportunities": 59,
+      "opportunities": 57,
       "linked": 0,
-      "avgQuality": 70,
+      "avgQuality": 71,
       "linkRate": 0
     },
     "editorial-mention": {
-      "opportunities": 68,
+      "opportunities": 64,
       "linked": 0,
       "avgQuality": 69,
       "linkRate": 0
@@ -34,7 +34,7 @@
   },
   "nextRunGuidance": [
     "resource-page",
-    "creator-resource",
-    "directory-submission"
+    "directory-submission",
+    "creator-resource"
   ]
 }

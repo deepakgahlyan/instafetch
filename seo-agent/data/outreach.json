@@ -1,5 +1,24 @@
 [
   {
+    "url": "https://support@curator.io/blog/instagram-marketing-tools",
+    "domain": "curator.io",
+    "to": "john@curator.io",
+    "subject": "One resource for your Instagram tools article",
+    "body": "Hello there,\n\nI came across “28 Types of Instagram Marketing Tools (With Top Options for Each)” while looking through Instagram resources and noticed the section on related tools.\n\nInstaFetch is another browser-based option for supported public Instagram media, and it may be worth considering if you update the list: https://www.instafetch.app.\n\nFeel free to take a look and decide whether it adds anything useful for your readers.\n\nThanks,\nInstaFetch",
+    "personalization": {
+      "targetDomain": "curator.io",
+      "articleTitle": "28 Types of Instagram Marketing Tools (With Top Options for Each)",
+      "opportunityType": "resource-page",
+      "variationSeed": 49253931,
+      "generatedFromTarget": true
+    },
+    "createdAt": "2026-12-17T13:27:04.639Z",
+    "sent": false,
+    "contactSource": "public-site-or-search",
+    "contactCheckedAt": "2026-12-17T13:27:30.631Z",
+    "sendError": "[{\"code\":10208,\"message\":\"email.sending.error.email.recipient_plan_restricted\"}]"
+  },
+  {
     "url": "https://socialbee.com/blog/instagram-tools",
     "domain": "socialbee.com",
     "to": "hello@socialbee.com",

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-18T13:03:28.024Z",
+  "generatedAt": "2026-12-19T12:31:25.695Z",
   "totalOpportunities": 500,
-  "qualified": 384,
+  "qualified": 387,
   "outreachDrafts": 46,
   "sent": 23,
   "linked": 0,
   "submissionQueue": 29,
   "byOpportunityType": {
     "resource-page": {
-      "opportunities": 385,
+      "opportunities": 387,
       "linked": 0,
       "avgQuality": 75,
       "linkRate": 0
     },
     "directory-submission": {
-      "opportunities": 53,
+      "opportunities": 51,
       "linked": 0,
       "avgQuality": 72,
       "linkRate": 0

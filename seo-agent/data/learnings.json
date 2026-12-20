@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-19T12:31:25.695Z",
+  "generatedAt": "2026-12-20T12:37:02.810Z",
   "totalOpportunities": 500,
-  "qualified": 387,
+  "qualified": 388,
   "outreachDrafts": 46,
   "sent": 23,
   "linked": 0,
   "submissionQueue": 29,
   "byOpportunityType": {
     "resource-page": {
-      "opportunities": 387,
+      "opportunities": 389,
       "linked": 0,
       "avgQuality": 75,
       "linkRate": 0
     },
     "directory-submission": {
-      "opportunities": 51,
+      "opportunities": 50,
       "linked": 0,
       "avgQuality": 72,
       "linkRate": 0
     },
     "editorial-mention": {
-      "opportunities": 58,
+      "opportunities": 57,
       "linked": 0,
       "avgQuality": 70,
       "linkRate": 0

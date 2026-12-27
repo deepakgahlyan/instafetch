@@ -25,7 +25,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:43.511Z"
+      "checkedAt": "2026-12-27T13:30:52.976Z"
     }
   },
   {
@@ -54,7 +54,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:44.779Z"
+      "checkedAt": "2026-12-27T13:30:54.111Z"
     }
   },
   {
@@ -83,7 +83,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:44.957Z"
+      "checkedAt": "2026-12-27T13:30:54.230Z"
     }
   },
   {
@@ -108,7 +108,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:20:45.080Z"
+      "checkedAt": "2026-12-27T13:30:54.300Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -141,7 +141,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:46.642Z"
+      "checkedAt": "2026-12-27T13:30:55.633Z"
     }
   },
   {
@@ -170,7 +170,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:47.388Z"
+      "checkedAt": "2026-12-27T13:30:56.296Z"
     }
   },
   {
@@ -199,7 +199,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:48.039Z"
+      "checkedAt": "2026-12-27T13:30:58.047Z"
     }
   },
   {
@@ -228,7 +228,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:48.669Z"
+      "checkedAt": "2026-12-27T13:30:58.396Z"
     }
   },
   {
@@ -257,7 +257,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:49.156Z"
+      "checkedAt": "2026-12-27T13:30:59.008Z"
     }
   },
   {
@@ -287,7 +287,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:50.841Z"
+      "checkedAt": "2026-12-27T13:31:01.209Z"
     }
   },
   {
@@ -316,7 +316,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:52.411Z"
+      "checkedAt": "2026-12-27T13:31:01.886Z"
     }
   },
   {
@@ -346,14 +346,14 @@
       "reachable": false,
       "linked": false,
       "error": "Request cannot be constructed from a URL that includes credentials: https://support@curator.io/blog/instagram-marketing-tools",
-      "checkedAt": "2026-12-26T13:20:52.411Z"
+      "checkedAt": "2026-12-27T13:31:01.886Z"
     }
   },
   {
     "url": "https://www.view-ig-story.com/blog/igram-vs-toolzu",
     "domain": "view-ig-story.com",
     "title": "iGram vs Toolzu: Instagram Downloader Comparison (2026) | ViewIGStory",
-    "snippet": "# iGram vs Toolzu: Instagram Downloader Comparison (2026)\n## Download features and content types\n| Feature | iGram | Toolzu |\n|---|---|---|\n| Reels download | ✅ | ✅ |\n| Video/post download | ✅ | ✅ |\n| Photo download | ✅ | ✅ |\n| Stories download | Limited | ✅ |\n| Highlights | ❌ | ✅ |\n| Extra tools (hashtags, analytics) | ❌ | ✅ |\n| Login required | No (basic) | For some features |\n| Watermark on output | No | No |\n| Ads | Heavy | Moderate |\n| Free tier | Yes | Limited | [...] \n## Pricing and reliability\nOn reliability, both have the inherent fragility of any third-party Instagram tool—when Instagram changes how its pages serve media, downloaders can break for days until they patch. iGram’s simpler scope means fewer moving parts to fail, but its heavy ad pipeline occasionally introduces dead-end redirects. Toolzu’s broader feature set gives it more surfaces that can break, though it’s generally maintained at a steady cadence. Neither is immune; expect occasional hiccups from both. [...] \n## Verdict\nBetween the two, the right pick depends on what you’re actually doing. Choose iGram if you want a free, no-account, paste-and-go downloader for reels, videos, and posts, and you can tolerate ads. Choose Toolzu if you’re a creator who wants story and highlight downloading plus marketing extras in one dashboard, and you don’t mind registering or paying for the fuller feature set.",
+    "snippet": "# iGram vs Toolzu: Instagram Downloader Comparison (2026)\nIf you’ve searched for a way to save Instagram videos, reels, or stories, two names come up often: iGram and Toolzu. Both market themselves as all-in-one Instagram downloaders, and both promise to grab media from public profiles in a few clicks. But they take noticeably different approaches to content scope, watermarking, ads, and what they ask of you before handing over a file. [...] \n## Download features and content types\n| Feature | iGram | Toolzu |\n|---|---|---|\n| Reels download | ✅ | ✅ |\n| Video/post download | ✅ | ✅ |\n| Photo download | ✅ | ✅ |\n| Stories download | Limited | ✅ |\n| Highlights | ❌ | ✅ |\n| Extra tools (hashtags, analytics) | ❌ | ✅ |\n| Login required | No (basic) | For some features |\n| Watermark on output | No | No |\n| Ads | Heavy | Moderate |\n| Free tier | Yes | Limited | [...] \n## Verdict\nBetween the two, the right pick depends on what you’re actually doing. Choose iGram if you want a free, no-account, paste-and-go downloader for reels, videos, and posts, and you can tolerate ads. Choose Toolzu if you’re a creator who wants story and highlight downloading plus marketing extras in one dashboard, and you don’t mind registering or paying for the fuller feature set.",
     "relevanceScore": 89,
     "linkabilityScore": 89,
     "editorialScore": 85,
@@ -365,9 +365,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-17T13:20:47.038Z",
+    "discoveredAt": "2026-12-27T13:30:46.059Z",
     "firstDiscoveredAt": "2026-12-17T13:20:47.038Z",
-    "lastSeenAt": "2026-12-17T13:20:47.038Z",
+    "lastSeenAt": "2026-12-27T13:30:46.059Z",
     "queries": [
       "Instagram downloader comparison"
     ],
@@ -375,7 +375,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:52.979Z"
+      "checkedAt": "2026-12-27T13:31:02.045Z"
     }
   },
   {
@@ -394,9 +394,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-26T13:20:39.748Z",
+    "discoveredAt": "2026-12-27T13:30:49.316Z",
     "firstDiscoveredAt": "2026-10-31T12:43:03.621Z",
-    "lastSeenAt": "2026-12-26T13:20:39.748Z",
+    "lastSeenAt": "2026-12-27T13:30:49.316Z",
     "queries": [
       "social media tools directory add tool"
     ],
@@ -404,7 +404,7 @@
       "reachable": false,
       "linked": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-26T13:20:53.031Z"
+      "checkedAt": "2026-12-27T13:31:02.088Z"
     }
   },
   {
@@ -433,7 +433,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:55.149Z"
+      "checkedAt": "2026-12-27T13:31:04.049Z"
     }
   },
   {
@@ -462,7 +462,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:55.350Z"
+      "checkedAt": "2026-12-27T13:31:04.457Z"
     }
   },
   {
@@ -492,7 +492,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:55.970Z"
+      "checkedAt": "2026-12-27T13:31:04.929Z"
     }
   },
   {
@@ -521,7 +521,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:56.264Z"
+      "checkedAt": "2026-12-27T13:31:05.124Z"
     }
   },
   {
@@ -550,7 +550,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:56.428Z"
+      "checkedAt": "2026-12-27T13:31:05.155Z"
     }
   },
   {
@@ -575,7 +575,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:57.183Z"
+      "checkedAt": "2026-12-27T13:31:05.500Z"
     },
     "linkabilityScore": 89,
     "authorityScore": 55,
@@ -605,7 +605,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:57.560Z"
+      "checkedAt": "2026-12-27T13:31:05.707Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -638,7 +638,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:58.374Z"
+      "checkedAt": "2026-12-27T13:31:06.197Z"
     }
   },
   {
@@ -667,7 +667,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:20:59.631Z"
+      "checkedAt": "2026-12-27T13:31:07.235Z"
     }
   },
   {
@@ -696,7 +696,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:20:59.716Z"
+      "checkedAt": "2026-12-27T13:31:07.298Z"
     }
   },
   {
@@ -725,7 +725,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:00.585Z"
+      "checkedAt": "2026-12-27T13:31:07.674Z"
     }
   },
   {
@@ -754,7 +754,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:00.898Z"
+      "checkedAt": "2026-12-27T13:31:07.954Z"
     }
   },
   {
@@ -783,7 +783,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:00.958Z"
+      "checkedAt": "2026-12-27T13:31:07.980Z"
     }
   },
   {
@@ -810,7 +810,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:01.333Z"
+      "checkedAt": "2026-12-27T13:31:08.064Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -821,7 +821,7 @@
     "url": "https://spector.net/blog/best-instagram-downloader-tools-apps-in-2026",
     "domain": "spector.net",
     "title": "Best Instagram Downloader Tools & Apps in 2026",
-    "snippet": "BaroSave lets Android users download unlimited reels, videos and photos. It also includes a repost feature to share content back to Instagram with credit.\n\n### AhaSave Video Downloader (Android)\n\nAhaSave offers batch downloads and additional playback features such as muting audio or landscape viewing.\n\n### SnapDownloader (Windows/Mac)\n\nSnapDownloader is a desktop app supporting downloads from thousands of websites including Instagram. [...] ### Spector.net\n\nSpector stands out for being ad-free and watermark-free. It supports the full range of Instagram videos from reels to long IGTV episodes.\n\nThe tool also includes built-in editing features such as trimming, resizing and subtitle addition.\n\n### Spector\n\nSpector works on Android, iOS and desktop browsers and allows quick downloads without registration.\n\nThe service supports photos, reels and stories but contains advertisements.\n\n## Recommended Mobile Apps\n\n### BaroSave (Android) [...] It allows batch downloads and HD video quality, making it ideal for creators and agencies.\n\n### FastSave (Android)\n\nFastSave enables batch downloading of photos and videos and includes privacy options to hide downloaded content inside the app.\n\n## Browser Extensions and Other Tools\n\n### Turbo Downloader for Instagram (Chrome Extension)\n\nTurbo Downloader adds a download button directly to Instagram posts in Chrome. It supports bulk downloads of photos, reels and stories.\n\n### Indown.io",
+    "snippet": "# Best Instagram Downloader Tools & Apps in 2026\n## Top Web-Based Instagram Downloaders in 2026\n### Igram (igram.world)\nIgram supports bulk downloads and delivers files in original quality. Because it’s web-based, there’s no software to install and it works smoothly on most browsers.\n\nMarketers appreciate the ability to download multiple posts or reels at once.\n\n### MyStorySaver.com\n\nMyStorySaver focuses on stories, reels and highlights. It offers fast downloads, HD quality and works on phones, tablets and PCs. [...] The platform emphasises privacy by using HTTPS encryption and not storing user data.\n\n### Spector.net\n\nSpector stands out for being ad-free and watermark-free. It supports the full range of Instagram videos from reels to long IGTV episodes.\n\nThe tool also includes built-in editing features such as trimming, resizing and subtitle addition.\n\n### Spector\n\nSpector works on Android, iOS and desktop browsers and allows quick downloads without registration. [...] \n## Recommended Mobile Apps\n### SnapDownloader (Windows/Mac)\nSnapDownloader is a desktop app supporting downloads from thousands of websites including Instagram.\n\nIt allows batch downloads and HD video quality, making it ideal for creators and agencies.\n\n### FastSave (Android)\n\nFastSave enables batch downloading of photos and videos and includes privacy options to hide downloaded content inside the app.",
     "relevanceScore": 81,
     "linkabilityScore": 89,
     "editorialScore": 85,
@@ -833,9 +833,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-06T15:46:12.775Z",
+    "discoveredAt": "2026-12-27T13:30:42.073Z",
     "firstDiscoveredAt": "2026-12-06T15:46:12.775Z",
-    "lastSeenAt": "2026-12-06T15:46:12.775Z",
+    "lastSeenAt": "2026-12-27T13:30:42.073Z",
     "queries": [
       "Instagram downloader tools"
     ],
@@ -843,7 +843,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:02.136Z"
+      "checkedAt": "2026-12-27T13:31:08.696Z"
     }
   },
   {
@@ -872,7 +872,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:02.835Z"
+      "checkedAt": "2026-12-27T13:31:09.342Z"
     }
   },
   {
@@ -901,7 +901,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:04.178Z"
+      "checkedAt": "2026-12-27T13:31:10.593Z"
     }
   },
   {
@@ -930,7 +930,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:06.352Z"
+      "checkedAt": "2026-12-27T13:31:12.613Z"
     }
   },
   {
@@ -961,14 +961,14 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:06.456Z"
+      "checkedAt": "2026-12-27T13:31:12.683Z"
     }
   },
   {
     "url": "https://fastigdownload.com/blog/best-free-instagram-downloader-tools-2026",
     "domain": "fastigdownload.com",
     "title": "Best Free Instagram Downloader Tools in 2026: Complete Comparison",
-    "snippet": "# Top Free Instagram Downloaders\n1. FastIGDownload — Our top pick. Supports all content types, ZIP downloads, 21 languages, fast and clean.\n2. SnapInsta — Good for basic photo and video downloads. No Story or Highlight support.\n3. SaveIG — Decent tool with photo, video, and Reel support. Limited advanced features. [...] \n4. iGram — Simple interface, handles photos and videos. Lacks bulk download and Story features.\n5. FastDL — Supports posts and Reels. No Stories, Highlights, or ZIP downloads.\n6. Inflact — Paid marketing suite with a basic free downloader. Full features require a subscription.\nLet us break down how each tool performs across the key criteria. [...] \n# Our Top Pick\n- ✓ Downloads all Instagram content types (photos, videos, Reels, Stories, Highlights, carousels, IGTV, profile pictures)\n- ✓ Full HD quality with no compression\n- ✓ Bulk ZIP downloads for carousels and multiple files\n- ✓ Available in 21 languages\n- ✓ Clean interface with minimal ads\n- ✓ Fast processing (2-5 seconds average)\n- ✓ No login, no app, no extension required\n- ✓ Works on all devices (iPhone, Android, PC, Mac)\n- ✓ 100% free with no premium tier",
+    "snippet": "# Top Free Instagram Downloaders\n1. FastIGDownload — Our top pick. Supports all content types, ZIP downloads, 21 languages, fast and clean.\n2. SnapInsta — Good for basic photo and video downloads. No Story or Highlight support.\n3. SaveIG — Decent tool with photo, video, and Reel support. Limited advanced features. [...] \n4. iGram — Simple interface, handles photos and videos. Lacks bulk download and Story features.\n5. FastDL — Supports posts and Reels. No Stories, Highlights, or ZIP downloads.\n6. Inflact — Paid marketing suite with a basic free downloader. Full features require a subscription.\nLet us break down how each tool performs across the key criteria.",
     "relevanceScore": 81,
     "linkabilityScore": 89,
     "editorialScore": 85,
@@ -980,9 +980,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-22T14:15:09.360Z",
+    "discoveredAt": "2026-12-27T13:30:42.072Z",
     "firstDiscoveredAt": "2026-12-08T18:41:27.285Z",
-    "lastSeenAt": "2026-12-22T14:15:09.360Z",
+    "lastSeenAt": "2026-12-27T13:30:42.072Z",
     "queries": [
       "Instagram downloader comparison",
       "Instagram downloader tools"
@@ -991,7 +991,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:06.878Z"
+      "checkedAt": "2026-12-27T13:31:13.007Z"
     }
   },
   {
@@ -1020,7 +1020,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:07.005Z"
+      "checkedAt": "2026-12-27T13:31:13.151Z"
     }
   },
   {
@@ -1039,9 +1039,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:37.784Z",
+    "discoveredAt": "2026-12-27T13:30:47.401Z",
     "firstDiscoveredAt": "2026-12-08T18:41:29.678Z",
-    "lastSeenAt": "2026-12-26T13:20:37.784Z",
+    "lastSeenAt": "2026-12-27T13:30:47.401Z",
     "queries": [
       "Instagram tools resource page",
       "social media tools Instagram"
@@ -1050,7 +1050,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:07.122Z"
+      "checkedAt": "2026-12-27T13:31:13.220Z"
     }
   },
   {
@@ -1069,9 +1069,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:33.024Z",
+    "discoveredAt": "2026-12-27T13:30:42.739Z",
     "firstDiscoveredAt": "2026-12-16T17:22:04.153Z",
-    "lastSeenAt": "2026-12-26T13:20:33.024Z",
+    "lastSeenAt": "2026-12-27T13:30:42.739Z",
     "queries": [
       "Instagram Reels downloader tools"
     ],
@@ -1079,7 +1079,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:07.226Z"
+      "checkedAt": "2026-12-27T13:31:13.266Z"
     }
   },
   {
@@ -1098,9 +1098,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:35.629Z",
+    "discoveredAt": "2026-12-27T13:30:45.328Z",
     "firstDiscoveredAt": "2026-12-05T15:44:47.812Z",
-    "lastSeenAt": "2026-12-26T13:20:35.629Z",
+    "lastSeenAt": "2026-12-27T13:30:45.328Z",
     "queries": [
       "Instagram tools resource page",
       "best Instagram tools for creators",
@@ -1111,7 +1111,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:07.570Z"
+      "checkedAt": "2026-12-27T13:31:13.522Z"
     }
   },
   {
@@ -1130,9 +1130,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-22T14:15:07.989Z",
+    "discoveredAt": "2026-12-27T13:30:44.691Z",
     "firstDiscoveredAt": "2026-12-19T12:25:01.929Z",
-    "lastSeenAt": "2026-12-22T14:15:07.989Z",
+    "lastSeenAt": "2026-12-27T13:30:44.691Z",
     "queries": [
       "Instagram marketing tools"
     ],
@@ -1140,7 +1140,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:08.674Z"
+      "checkedAt": "2026-12-27T13:31:14.453Z"
     }
   },
   {
@@ -1169,7 +1169,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:09.373Z"
+      "checkedAt": "2026-12-27T13:31:15.037Z"
     }
   },
   {
@@ -1198,7 +1198,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:09.646Z"
+      "checkedAt": "2026-12-27T13:31:15.191Z"
     }
   },
   {
@@ -1217,9 +1217,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-26T13:20:39.041Z",
+    "discoveredAt": "2026-12-27T13:30:48.656Z",
     "firstDiscoveredAt": "2026-08-18T08:17:01.683Z",
-    "lastSeenAt": "2026-12-26T13:20:39.041Z",
+    "lastSeenAt": "2026-12-27T13:30:48.656Z",
     "queries": [
       "Instagram tools directory submit",
       "Instagram tools resource page"
@@ -1228,7 +1228,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:10.045Z"
+      "checkedAt": "2026-12-27T13:31:15.493Z"
     }
   },
   {
@@ -1257,7 +1257,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:12.849Z"
+      "checkedAt": "2026-12-27T13:31:18.068Z"
     }
   },
   {
@@ -1287,7 +1287,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:13.124Z"
+      "checkedAt": "2026-12-27T13:31:18.301Z"
     }
   },
   {
@@ -1316,7 +1316,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:13.916Z"
+      "checkedAt": "2026-12-27T13:31:18.665Z"
     }
   },
   {
@@ -1345,7 +1345,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:15.280Z"
+      "checkedAt": "2026-12-27T13:31:20.080Z"
     }
   },
   {
@@ -1371,7 +1371,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:16.276Z"
+      "checkedAt": "2026-12-27T13:31:20.901Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -1404,7 +1404,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:16.903Z"
+      "checkedAt": "2026-12-27T13:31:21.309Z"
     }
   },
   {
@@ -1433,7 +1433,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:17.435Z"
+      "checkedAt": "2026-12-27T13:31:21.555Z"
     }
   },
   {
@@ -1462,7 +1462,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:18.702Z"
+      "checkedAt": "2026-12-27T13:31:22.390Z"
     }
   },
   {
@@ -1491,7 +1491,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:19.193Z"
+      "checkedAt": "2026-12-27T13:31:22.742Z"
     }
   },
   {
@@ -1520,7 +1520,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:21.182Z"
+      "checkedAt": "2026-12-27T13:31:24.759Z"
     }
   },
   {
@@ -1549,7 +1549,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:26.376Z"
+      "checkedAt": "2026-12-27T13:31:30.349Z"
     }
   },
   {
@@ -1574,7 +1574,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:26.988Z"
+      "checkedAt": "2026-12-27T13:31:31.005Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -1607,7 +1607,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:27.124Z"
+      "checkedAt": "2026-12-27T13:31:31.817Z"
     }
   },
   {
@@ -1636,7 +1636,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:28.769Z"
+      "checkedAt": "2026-12-27T13:31:33.258Z"
     }
   },
   {
@@ -1668,7 +1668,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:28.844Z"
+      "checkedAt": "2026-12-27T13:31:33.285Z"
     }
   },
   {
@@ -1698,7 +1698,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:29.472Z"
+      "checkedAt": "2026-12-27T13:31:33.663Z"
     }
   },
   {
@@ -1727,7 +1727,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:31.305Z"
+      "checkedAt": "2026-12-27T13:31:34.438Z"
     }
   },
   {
@@ -1756,7 +1756,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:31.320Z"
+      "checkedAt": "2026-12-27T13:31:34.446Z"
     }
   },
   {
@@ -1785,7 +1785,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:31.468Z"
+      "checkedAt": "2026-12-27T13:31:34.540Z"
     }
   },
   {
@@ -1813,7 +1813,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:31.821Z"
+      "checkedAt": "2026-12-27T13:31:34.647Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -1846,7 +1846,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:32.977Z"
+      "checkedAt": "2026-12-27T13:31:35.637Z"
     }
   },
   {
@@ -1875,7 +1875,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:33.233Z"
+      "checkedAt": "2026-12-27T13:31:36.333Z"
     }
   },
   {
@@ -1904,7 +1904,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:33.346Z"
+      "checkedAt": "2026-12-27T13:31:36.394Z"
     }
   },
   {
@@ -1923,9 +1923,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:33.692Z",
+    "discoveredAt": "2026-12-27T13:30:43.417Z",
     "firstDiscoveredAt": "2026-11-29T15:40:23.310Z",
-    "lastSeenAt": "2026-12-26T13:20:33.692Z",
+    "lastSeenAt": "2026-12-27T13:30:43.417Z",
     "queries": [
       "best Instagram tools for creators"
     ],
@@ -1933,7 +1933,7 @@
       "reachable": false,
       "linked": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-26T13:21:33.584Z"
+      "checkedAt": "2026-12-27T13:31:36.556Z"
     }
   },
   {
@@ -1962,7 +1962,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:33.910Z"
+      "checkedAt": "2026-12-27T13:31:36.793Z"
     }
   },
   {
@@ -1991,7 +1991,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:34.749Z"
+      "checkedAt": "2026-12-27T13:31:37.460Z"
     }
   },
   {
@@ -2020,7 +2020,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:34.871Z"
+      "checkedAt": "2026-12-27T13:31:37.531Z"
     }
   },
   {
@@ -2049,7 +2049,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:35.437Z"
+      "checkedAt": "2026-12-27T13:31:37.759Z"
     }
   },
   {
@@ -2078,7 +2078,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:35.581Z"
+      "checkedAt": "2026-12-27T13:31:38.386Z"
     }
   },
   {
@@ -2107,7 +2107,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:35.992Z"
+      "checkedAt": "2026-12-27T13:31:38.709Z"
     }
   },
   {
@@ -2136,7 +2136,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:36.290Z"
+      "checkedAt": "2026-12-27T13:31:39.004Z"
     }
   },
   {
@@ -2165,7 +2165,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:37.593Z"
+      "checkedAt": "2026-12-27T13:31:39.071Z"
     }
   },
   {
@@ -2184,9 +2184,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:34.972Z",
+    "discoveredAt": "2026-12-27T13:30:44.691Z",
     "firstDiscoveredAt": "2026-12-09T21:14:51.101Z",
-    "lastSeenAt": "2026-12-26T13:20:34.972Z",
+    "lastSeenAt": "2026-12-27T13:30:44.691Z",
     "queries": [
       "Instagram marketing tools"
     ],
@@ -2194,14 +2194,14 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:37.846Z"
+      "checkedAt": "2026-12-27T13:31:39.236Z"
     }
   },
   {
     "url": "https://boostbysocial.com/blog/ig-tools",
     "domain": "boostbysocial.com",
     "title": "IG Tools: 22 Best Free Instagram Tools for Creators in 2026",
-    "snippet": "# 22 Best Free IG Tools for Content Creation in 2026\n## What Are IG Tools?\nFirstly, you must know whether these tools are safe or unsafe before adding them to your account.\n|  |  |  |\n|---|---|---|\n| Type of Tool | What It Does | Is It Safe? |\n| Official partner tools (Buffer, Iconosquare & Hootsuite) | Design, schedule, analyse, reply | Yes |\n| Meta’s own tools (Meta Business Suite, Meta Business Manager, & Meta Ads Manager) | Post, track, and run ads. | Yes |\n| Free followers or likes sites | Offer fake likes and followers. | No | [...] \n## 6 Best Free Instagram Tools for Content Creation\n|  |  |  |\n|---|---|---|\n| Tool | Best For | Free Plan Highlights |\n| VSCO | Photo filters | Presets for one consistent feed look |\n| Unsplash / Pexels | Stock photos | Millions of free images |\n| InShot | Quick mobile edits | Trimming, music, filters, text overlays |\n| CapCut | Reels and video | Auto-captions, 4K export, without watermark |\n| Canva | All-round design | Thousands of ready Instagram templates |\n| Adobe Express | Fast graphics | Background removal and animations |",
+    "snippet": "# 22 Best Free IG Tools for Content Creation in 2026\n## What Are IG Tools?\nIG tools are applications that creators can use to create, design, and schedule content on Instagram. These tools can easily handle video editing, post scheduling, tracking data, and designing. Creators can use most tools with free and premium plans. The best thing about these tools is that you can connect them. Through Instagram’s official API, without logging in to any third-party websites or apps. [...] Firstly, you must know whether these tools are safe or unsafe before adding them to your account.\n|  |  |  |\n|---|---|---|\n| Type of Tool | What It Does | Is It Safe? |\n| Official partner tools (Buffer, Iconosquare & Hootsuite) | Design, schedule, analyse, reply | Yes |\n| Meta’s own tools (Meta Business Suite, Meta Business Manager, & Meta Ads Manager) | Post, track, and run ads. | Yes |\n| Free followers or likes sites | Offer fake likes and followers. | No | [...] \n## 6 Best Free Instagram Tools for Content Creation\n|  |  |  |\n|---|---|---|\n| Tool | Best For | Free Plan Highlights |\n| VSCO | Photo filters | Presets for one consistent feed look |\n| Unsplash / Pexels | Stock photos | Millions of free images |\n| InShot | Quick mobile edits | Trimming, music, filters, text overlays |\n| CapCut | Reels and video | Auto-captions, 4K export, without watermark |\n| Canva | All-round design | Thousands of ready Instagram templates |\n| Adobe Express | Fast graphics | Background removal and animations |",
     "relevanceScore": 73,
     "linkabilityScore": 89,
     "editorialScore": 85,
@@ -2213,9 +2213,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:37.785Z",
+    "discoveredAt": "2026-12-27T13:30:47.401Z",
     "firstDiscoveredAt": "2026-12-09T21:14:55.292Z",
-    "lastSeenAt": "2026-12-26T13:20:37.785Z",
+    "lastSeenAt": "2026-12-27T13:30:47.401Z",
     "queries": [
       "Instagram tools resource page",
       "best Instagram tools for creators"
@@ -2224,7 +2224,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:39.479Z"
+      "checkedAt": "2026-12-27T13:31:40.336Z"
     }
   },
   {
@@ -2253,14 +2253,14 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:40.072Z"
+      "checkedAt": "2026-12-27T13:31:40.777Z"
     }
   },
   {
     "url": "https://12amagency.com/blog/best-instagram-video-downloader-tools",
     "domain": "12amagency.com",
     "title": "7 Best Instagram Video Downloader Tools - 12AM Agency",
-    "snippet": "# Quick Answer\nGrabfy is the top pick for most people who need a free, browser-based Instagram downloader that covers Reels, videos, photos, Stories, and carousels in one place with no account required. SnapDownloader is the better fit for desktop batch downloading across many sites, and Inflact covers Stories, Highlights and profile pictures in one place. [...] \n\n# Key Takeaways\n- Grabfy is my top pick overall for a web-based Instagram downloader covering public Reels, videos, photos, Stories, and carousels. Its browser-based, copy-and-paste workflow requires no account.\n- SnapDownloader is the desktop pick for batch queues, conversions, and downloads from multiple platforms.\n- These tools are limited to public content. They don’t bypass private-account controls, and downloading a file doesn’t grant permission to reuse it. [...] \n# How I tested these Instagram downloader tools\n1. Grabfy\nGrabfy pros\n- One copy-and-paste workflow for public videos, Reels, photos, Stories, and carousels\n- No account, signup, or login required\n- Provides MP4 options for Instagram videos\n- Carousel Downloader is built for multi-slide posts containing photos, videos or both\n- Story Viewer and Story Saver are available in the same tool suite\n- Runs in mobile and desktop browsers with nothing to install\n- Clearly states that Story viewing is limited to public profiles\nGrabfy cons",
+    "snippet": "# Quick Answer\nGrabfy is the top pick for most people who need a free, browser-based Instagram downloader that covers Reels, videos, photos, Stories, and carousels in one place with no account required. SnapDownloader is the better fit for desktop batch downloading across many sites, and Inflact covers Stories, Highlights and profile pictures in one place. [...] \n\n# Key Takeaways\n- Grabfy is my top pick overall for a web-based Instagram downloader covering public Reels, videos, photos, Stories, and carousels. Its browser-based, copy-and-paste workflow requires no account.\n- SnapDownloader is the desktop pick for batch queues, conversions, and downloads from multiple platforms.\n- These tools are limited to public content. They don’t bypass private-account controls, and downloading a file doesn’t grant permission to reuse it.",
     "relevanceScore": 73,
     "linkabilityScore": 89,
     "editorialScore": 85,
@@ -2272,9 +2272,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:31.945Z",
+    "discoveredAt": "2026-12-27T13:30:42.073Z",
     "firstDiscoveredAt": "2026-12-11T23:41:02.060Z",
-    "lastSeenAt": "2026-12-26T13:20:31.945Z",
+    "lastSeenAt": "2026-12-27T13:30:42.073Z",
     "queries": [
       "Instagram downloader tools"
     ],
@@ -2282,7 +2282,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:41.319Z"
+      "checkedAt": "2026-12-27T13:31:43.241Z"
     }
   },
   {
@@ -2311,7 +2311,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:41.446Z"
+      "checkedAt": "2026-12-27T13:31:43.346Z"
     }
   },
   {
@@ -2340,7 +2340,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:43.223Z"
+      "checkedAt": "2026-12-27T13:31:44.381Z"
     }
   },
   {
@@ -2369,7 +2369,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:43.330Z"
+      "checkedAt": "2026-12-27T13:31:44.479Z"
     }
   },
   {
@@ -2398,7 +2398,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:44.296Z"
+      "checkedAt": "2026-12-27T13:31:47.391Z"
     }
   },
   {
@@ -2427,7 +2427,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:44.378Z"
+      "checkedAt": "2026-12-27T13:31:47.465Z"
     }
   },
   {
@@ -2456,7 +2456,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:45.585Z"
+      "checkedAt": "2026-12-27T13:31:48.448Z"
     }
   },
   {
@@ -2485,7 +2485,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:45.848Z"
+      "checkedAt": "2026-12-27T13:31:48.642Z"
     }
   },
   {
@@ -2504,9 +2504,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-25T13:58:56.874Z",
+    "discoveredAt": "2026-12-27T13:30:42.740Z",
     "firstDiscoveredAt": "2026-12-16T17:22:04.153Z",
-    "lastSeenAt": "2026-12-25T13:58:56.874Z",
+    "lastSeenAt": "2026-12-27T13:30:42.740Z",
     "queries": [
       "Instagram Reels downloader tools"
     ],
@@ -2514,7 +2514,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:46.071Z"
+      "checkedAt": "2026-12-27T13:31:49.031Z"
     }
   },
   {
@@ -2544,7 +2544,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:46.273Z"
+      "checkedAt": "2026-12-27T13:31:49.189Z"
     }
   },
   {
@@ -2578,7 +2578,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:46.558Z"
+      "checkedAt": "2026-12-27T13:31:49.375Z"
     }
   },
   {
@@ -2608,7 +2608,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:53.749Z"
+      "checkedAt": "2026-12-27T13:31:54.893Z"
     }
   },
   {
@@ -2634,7 +2634,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:53.956Z"
+      "checkedAt": "2026-12-27T13:31:55.159Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -2667,7 +2667,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:21:54.073Z"
+      "checkedAt": "2026-12-27T13:31:55.185Z"
     }
   },
   {
@@ -2696,7 +2696,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:54.445Z"
+      "checkedAt": "2026-12-27T13:31:55.295Z"
     }
   },
   {
@@ -2725,7 +2725,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:54.592Z"
+      "checkedAt": "2026-12-27T13:31:55.354Z"
     }
   },
   {
@@ -2756,7 +2756,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:54.752Z"
+      "checkedAt": "2026-12-27T13:31:55.430Z"
     }
   },
   {
@@ -2785,7 +2785,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:55.200Z"
+      "checkedAt": "2026-12-27T13:31:55.770Z"
     }
   },
   {
@@ -2814,7 +2814,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:55.422Z"
+      "checkedAt": "2026-12-27T13:31:55.927Z"
     }
   },
   {
@@ -2843,7 +2843,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:55.668Z"
+      "checkedAt": "2026-12-27T13:31:56.106Z"
     }
   },
   {
@@ -2869,7 +2869,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:55.809Z"
+      "checkedAt": "2026-12-27T13:31:56.172Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 81,
@@ -2892,9 +2892,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-26T13:20:39.748Z",
+    "discoveredAt": "2026-12-27T13:30:49.317Z",
     "firstDiscoveredAt": "2026-09-01T11:45:18.691Z",
-    "lastSeenAt": "2026-12-26T13:20:39.748Z",
+    "lastSeenAt": "2026-12-27T13:30:49.317Z",
     "queries": [
       "social media tools directory add tool"
     ],
@@ -2902,7 +2902,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:56.079Z"
+      "checkedAt": "2026-12-27T13:31:56.274Z"
     }
   },
   {
@@ -2932,7 +2932,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:56.305Z"
+      "checkedAt": "2026-12-27T13:31:56.474Z"
     }
   },
   {
@@ -2961,7 +2961,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:57.041Z"
+      "checkedAt": "2026-12-27T13:31:57.255Z"
     }
   },
   {
@@ -2990,7 +2990,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:57.360Z"
+      "checkedAt": "2026-12-27T13:31:57.520Z"
     }
   },
   {
@@ -3019,7 +3019,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:21:57.816Z"
+      "checkedAt": "2026-12-27T13:31:58.354Z"
     }
   },
   {
@@ -3048,7 +3048,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:00.455Z"
+      "checkedAt": "2026-12-27T13:32:01.336Z"
     }
   },
   {
@@ -3067,9 +3067,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-25T13:59:03.654Z",
+    "discoveredAt": "2026-12-27T13:30:49.317Z",
     "firstDiscoveredAt": "2026-12-17T13:20:52.040Z",
-    "lastSeenAt": "2026-12-25T13:59:03.654Z",
+    "lastSeenAt": "2026-12-27T13:30:49.317Z",
     "queries": [
       "social media tools directory add tool"
     ],
@@ -3077,7 +3077,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:00.495Z"
+      "checkedAt": "2026-12-27T13:32:01.373Z"
     }
   },
   {
@@ -3106,7 +3106,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:02.443Z"
+      "checkedAt": "2026-12-27T13:32:02.838Z"
     }
   },
   {
@@ -3135,7 +3135,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:02.745Z"
+      "checkedAt": "2026-12-27T13:32:03.001Z"
     }
   },
   {
@@ -3154,9 +3154,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:31.946Z",
+    "discoveredAt": "2026-12-27T13:30:42.073Z",
     "firstDiscoveredAt": "2026-12-11T23:41:02.060Z",
-    "lastSeenAt": "2026-12-26T13:20:31.946Z",
+    "lastSeenAt": "2026-12-27T13:30:42.073Z",
     "queries": [
       "Instagram downloader tools"
     ],
@@ -3164,7 +3164,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:02.911Z"
+      "checkedAt": "2026-12-27T13:32:03.315Z"
     }
   },
   {
@@ -3183,9 +3183,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:38.428Z",
+    "discoveredAt": "2026-12-27T13:30:48.080Z",
     "firstDiscoveredAt": "2026-09-18T11:24:13.471Z",
-    "lastSeenAt": "2026-12-26T13:20:38.428Z",
+    "lastSeenAt": "2026-12-27T13:30:48.080Z",
     "queries": [
       "Instagram creator blog tools"
     ],
@@ -3193,7 +3193,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:03.399Z"
+      "checkedAt": "2026-12-27T13:32:03.708Z"
     }
   },
   {
@@ -3212,9 +3212,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:36.263Z",
+    "discoveredAt": "2026-12-27T13:30:46.059Z",
     "firstDiscoveredAt": "2026-08-24T06:31:45.188Z",
-    "lastSeenAt": "2026-12-26T13:20:36.263Z",
+    "lastSeenAt": "2026-12-27T13:30:46.059Z",
     "queries": [
       "Instagram downloader comparison",
       "Instagram downloader tools"
@@ -3223,7 +3223,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:03.521Z"
+      "checkedAt": "2026-12-27T13:32:03.788Z"
     }
   },
   {
@@ -3252,7 +3252,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:03.805Z"
+      "checkedAt": "2026-12-27T13:32:03.859Z"
     }
   },
   {
@@ -3271,9 +3271,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-26T13:20:39.041Z",
+    "discoveredAt": "2026-12-27T13:30:48.656Z",
     "firstDiscoveredAt": "2026-11-29T15:40:20.696Z",
-    "lastSeenAt": "2026-12-26T13:20:39.041Z",
+    "lastSeenAt": "2026-12-27T13:30:48.656Z",
     "queries": [
       "Instagram downloader tools",
       "Instagram tools directory submit",
@@ -3283,7 +3283,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:04.103Z"
+      "checkedAt": "2026-12-27T13:32:04.071Z"
     }
   },
   {
@@ -3308,7 +3308,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:04.144Z"
+      "checkedAt": "2026-12-27T13:32:04.103Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -3341,7 +3341,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:04.540Z"
+      "checkedAt": "2026-12-27T13:32:04.355Z"
     }
   },
   {
@@ -3370,7 +3370,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:04.580Z"
+      "checkedAt": "2026-12-27T13:32:04.390Z"
     }
   },
   {
@@ -3399,7 +3399,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:05.059Z"
+      "checkedAt": "2026-12-27T13:32:04.781Z"
     }
   },
   {
@@ -3428,7 +3428,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:05.217Z"
+      "checkedAt": "2026-12-27T13:32:04.888Z"
     }
   },
   {
@@ -3458,7 +3458,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:06.111Z"
+      "checkedAt": "2026-12-27T13:32:05.469Z"
     }
   },
   {
@@ -3488,7 +3488,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:06.531Z"
+      "checkedAt": "2026-12-27T13:32:05.729Z"
     }
   },
   {
@@ -3517,7 +3517,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:06.808Z"
+      "checkedAt": "2026-12-27T13:32:05.892Z"
     }
   },
   {
@@ -3542,7 +3542,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:07.605Z"
+      "checkedAt": "2026-12-27T13:32:06.559Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -3571,7 +3571,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:08.227Z"
+      "checkedAt": "2026-12-27T13:32:07.395Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 81,
@@ -3601,7 +3601,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:08.327Z"
+      "checkedAt": "2026-12-27T13:32:07.466Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 81,
@@ -3636,7 +3636,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:08.735Z"
+      "checkedAt": "2026-12-27T13:32:07.886Z"
     }
   },
   {
@@ -3665,7 +3665,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:08.826Z"
+      "checkedAt": "2026-12-27T13:32:07.950Z"
     }
   },
   {
@@ -3694,7 +3694,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:09.310Z"
+      "checkedAt": "2026-12-27T13:32:08.188Z"
     }
   },
   {
@@ -3723,7 +3723,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:09.464Z"
+      "checkedAt": "2026-12-27T13:32:08.292Z"
     }
   },
   {
@@ -3752,7 +3752,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:09.520Z"
+      "checkedAt": "2026-12-27T13:32:08.389Z"
     }
   },
   {
@@ -3781,7 +3781,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:09.634Z"
+      "checkedAt": "2026-12-27T13:32:08.466Z"
     }
   },
   {
@@ -3810,7 +3810,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:11.336Z"
+      "checkedAt": "2026-12-27T13:32:09.861Z"
     }
   },
   {
@@ -3839,7 +3839,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:11.426Z"
+      "checkedAt": "2026-12-27T13:32:09.968Z"
     }
   },
   {
@@ -3868,7 +3868,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:11.710Z"
+      "checkedAt": "2026-12-27T13:32:10.776Z"
     }
   },
   {
@@ -3897,7 +3897,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:11.911Z"
+      "checkedAt": "2026-12-27T13:32:10.847Z"
     }
   },
   {
@@ -3926,7 +3926,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:11.932Z"
+      "checkedAt": "2026-12-27T13:32:10.855Z"
     }
   },
   {
@@ -3955,7 +3955,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:12.925Z"
+      "checkedAt": "2026-12-27T13:32:11.942Z"
     }
   },
   {
@@ -3984,7 +3984,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:17.046Z"
+      "checkedAt": "2026-12-27T13:32:16.456Z"
     }
   },
   {
@@ -4013,7 +4013,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:17.383Z"
+      "checkedAt": "2026-12-27T13:32:16.731Z"
     }
   },
   {
@@ -4042,7 +4042,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:17.889Z"
+      "checkedAt": "2026-12-27T13:32:17.056Z"
     }
   },
   {
@@ -4072,7 +4072,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:17.997Z"
+      "checkedAt": "2026-12-27T13:32:17.114Z"
     }
   },
   {
@@ -4101,7 +4101,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:18.115Z"
+      "checkedAt": "2026-12-27T13:32:17.169Z"
     }
   },
   {
@@ -4130,7 +4130,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:18.592Z"
+      "checkedAt": "2026-12-27T13:32:17.327Z"
     }
   },
   {
@@ -4159,7 +4159,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:19.274Z"
+      "checkedAt": "2026-12-27T13:32:17.897Z"
     }
   },
   {
@@ -4188,7 +4188,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:19.643Z"
+      "checkedAt": "2026-12-27T13:32:18.051Z"
     }
   },
   {
@@ -4217,7 +4217,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:21.653Z"
+      "checkedAt": "2026-12-27T13:32:20.302Z"
     }
   },
   {
@@ -4246,7 +4246,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:21.973Z"
+      "checkedAt": "2026-12-27T13:32:20.724Z"
     }
   },
   {
@@ -4275,7 +4275,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:22.090Z"
+      "checkedAt": "2026-12-27T13:32:20.801Z"
     }
   },
   {
@@ -4306,7 +4306,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:22.323Z"
+      "checkedAt": "2026-12-27T13:32:20.857Z"
     }
   },
   {
@@ -4335,7 +4335,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:22.545Z"
+      "checkedAt": "2026-12-27T13:32:21.025Z"
     }
   },
   {
@@ -4364,7 +4364,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:22.875Z"
+      "checkedAt": "2026-12-27T13:32:21.299Z"
     }
   },
   {
@@ -4392,7 +4392,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:24.289Z"
+      "checkedAt": "2026-12-27T13:32:21.548Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -4425,7 +4425,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:24.501Z"
+      "checkedAt": "2026-12-27T13:32:21.659Z"
     }
   },
   {
@@ -4454,7 +4454,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:24.956Z"
+      "checkedAt": "2026-12-27T13:32:22.057Z"
     }
   },
   {
@@ -4483,7 +4483,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:24.995Z"
+      "checkedAt": "2026-12-27T13:32:22.074Z"
     }
   },
   {
@@ -4513,7 +4513,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:25.125Z"
+      "checkedAt": "2026-12-27T13:32:22.099Z"
     }
   },
   {
@@ -4542,7 +4542,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:25.285Z"
+      "checkedAt": "2026-12-27T13:32:22.210Z"
     }
   },
   {
@@ -4571,7 +4571,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:25.306Z"
+      "checkedAt": "2026-12-27T13:32:22.220Z"
     }
   },
   {
@@ -4601,7 +4601,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:25.381Z"
+      "checkedAt": "2026-12-27T13:32:22.303Z"
     }
   },
   {
@@ -4630,7 +4630,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:26.248Z"
+      "checkedAt": "2026-12-27T13:32:22.984Z"
     }
   },
   {
@@ -4661,7 +4661,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:26.585Z"
+      "checkedAt": "2026-12-27T13:32:23.166Z"
     }
   },
   {
@@ -4690,7 +4690,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:28.282Z"
+      "checkedAt": "2026-12-27T13:32:24.951Z"
     }
   },
   {
@@ -4720,7 +4720,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:28.295Z"
+      "checkedAt": "2026-12-27T13:32:24.957Z"
     }
   },
   {
@@ -4749,7 +4749,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:28.629Z"
+      "checkedAt": "2026-12-27T13:32:25.257Z"
     }
   },
   {
@@ -4778,7 +4778,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:29.192Z"
+      "checkedAt": "2026-12-27T13:32:25.361Z"
     }
   },
   {
@@ -4803,7 +4803,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:30.714Z"
+      "checkedAt": "2026-12-27T13:32:26.959Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -4837,14 +4837,14 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:30.902Z"
+      "checkedAt": "2026-12-27T13:32:27.096Z"
     }
   },
   {
     "url": "https://aubrium.com/blog/best-instagram-tools-for-new-creators",
     "domain": "aubrium.com",
     "title": "Best Instagram Tools for New Creators (2026) | Aubrium",
-    "snippet": "# Best Instagram tools for creators who are just starting out\nThe short answer\n\nA creator who's just starting needs few Instagram tools, and most cost nothing. Use Edits or CapCut to edit, Canva for carousels and covers, and Instagram Insights for your numbers. The one worth paying for is Aubrium, which shows the reels that took off for accounts your size. Skip schedulers and paid analytics until later.\n\n## How many tools does a new creator need?\n\nFour jobs, so about four tools. Here they are in the order you'd do them.\n\n1 [...] \n## The 8 tools at a glance\n| Tool | The job it does | Costs | When to get it |\n|---|---|---|---|\n| 1\\. Aubrium | Shows what took off for accounts your size | $49/mo | When you don't know what to post |\n| 2\\. Edits | Instagram's own video editor | $0 | Day one |\n| 3\\. Instagram Insights | Your own reel numbers | $0 | Day one |\n| 4\\. CapCut | Video editor with templates | A free plan | Day one, if you'd rather not use Edits | [...] \n| 5\\. Canva | Carousels, covers and text slides | A free plan | When you post your first carousel |\n| 6\\. Meta Business Suite | Meta's own scheduler | $0 | When you want to plan a week ahead |\n| 7\\. Buffer | Scheduler | A free plan | Later |\n| 8\\. Later | Planner and scheduler | $25/mo | Later |",
+    "snippet": "# Best Instagram tools for creators who are just starting out\nA creator who's just starting needs few Instagram tools, and most cost nothing. Use Edits or CapCut to edit, Canva for carousels and covers, and Instagram Insights for your numbers. The one worth paying for is Aubrium, which shows the reels that took off for accounts your size. Skip schedulers and paid analytics until later.\n\n## How many tools does a new creator need?\n\nFour jobs, so about four tools. Here they are in the order you'd do them.\n\n1 [...] \n## The 8 tools at a glance\n| Tool | The job it does | Costs | When to get it |\n|---|---|---|---|\n| 1\\. Aubrium | Shows what took off for accounts your size | $49/mo | When you don't know what to post |\n| 2\\. Edits | Instagram's own video editor | $0 | Day one |\n| 3\\. Instagram Insights | Your own reel numbers | $0 | Day one |\n| 4\\. CapCut | Video editor with templates | A free plan | Day one, if you'd rather not use Edits | [...] \n| 5\\. Canva | Carousels, covers and text slides | A free plan | When you post your first carousel |\n| 6\\. Meta Business Suite | Meta's own scheduler | $0 | When you want to plan a week ahead |\n| 7\\. Buffer | Scheduler | A free plan | Later |\n| 8\\. Later | Planner and scheduler | $25/mo | Later |",
     "relevanceScore": 65,
     "linkabilityScore": 89,
     "editorialScore": 85,
@@ -4856,9 +4856,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-15T02:00:37.899Z",
+    "discoveredAt": "2026-12-27T13:30:43.417Z",
     "firstDiscoveredAt": "2026-11-28T15:39:07.400Z",
-    "lastSeenAt": "2026-12-15T02:00:37.899Z",
+    "lastSeenAt": "2026-12-27T13:30:43.417Z",
     "queries": [
       "best Instagram tools for creators"
     ],
@@ -4866,7 +4866,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:31.590Z"
+      "checkedAt": "2026-12-27T13:32:27.380Z"
     }
   },
   {
@@ -4895,7 +4895,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:31.630Z"
+      "checkedAt": "2026-12-27T13:32:27.412Z"
     }
   },
   {
@@ -4914,9 +4914,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:33.024Z",
+    "discoveredAt": "2026-12-27T13:30:42.739Z",
     "firstDiscoveredAt": "2026-11-29T15:40:22.021Z",
-    "lastSeenAt": "2026-12-26T13:20:33.024Z",
+    "lastSeenAt": "2026-12-27T13:30:42.739Z",
     "queries": [
       "Instagram Reels downloader tools"
     ],
@@ -4924,7 +4924,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:32.843Z"
+      "checkedAt": "2026-12-27T13:32:27.644Z"
     }
   },
   {
@@ -4953,7 +4953,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:32.961Z"
+      "checkedAt": "2026-12-27T13:32:27.738Z"
     }
   },
   {
@@ -4982,7 +4982,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:34.721Z"
+      "checkedAt": "2026-12-27T13:32:29.282Z"
     }
   },
   {
@@ -5011,7 +5011,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 410,
-      "checkedAt": "2026-12-26T13:22:34.858Z"
+      "checkedAt": "2026-12-27T13:32:29.375Z"
     }
   },
   {
@@ -5030,9 +5030,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:33.024Z",
+    "discoveredAt": "2026-12-27T13:30:42.740Z",
     "firstDiscoveredAt": "2026-11-30T19:25:56.693Z",
-    "lastSeenAt": "2026-12-26T13:20:33.024Z",
+    "lastSeenAt": "2026-12-27T13:30:42.740Z",
     "queries": [
       "Instagram Reels downloader tools"
     ],
@@ -5040,7 +5040,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:35.801Z"
+      "checkedAt": "2026-12-27T13:32:29.630Z"
     }
   },
   {
@@ -5069,7 +5069,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:36.109Z"
+      "checkedAt": "2026-12-27T13:32:30.011Z"
     }
   },
   {
@@ -5088,9 +5088,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:38.428Z",
+    "discoveredAt": "2026-12-27T13:30:48.080Z",
     "firstDiscoveredAt": "2026-08-18T08:16:50.913Z",
-    "lastSeenAt": "2026-12-26T13:20:38.428Z",
+    "lastSeenAt": "2026-12-27T13:30:48.080Z",
     "queries": [
       "best Instagram tools for creators",
       "Instagram creator blog tools",
@@ -5100,7 +5100,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:36.198Z"
+      "checkedAt": "2026-12-27T13:32:30.114Z"
     }
   },
   {
@@ -5129,7 +5129,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:36.822Z"
+      "checkedAt": "2026-12-27T13:32:31.013Z"
     }
   },
   {
@@ -5158,7 +5158,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:36.996Z"
+      "checkedAt": "2026-12-27T13:32:32.302Z"
     }
   },
   {
@@ -5187,7 +5187,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:37.076Z"
+      "checkedAt": "2026-12-27T13:32:32.367Z"
     }
   },
   {
@@ -5216,7 +5216,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:37.657Z"
+      "checkedAt": "2026-12-27T13:32:32.789Z"
     }
   },
   {
@@ -5245,7 +5245,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:38.155Z"
+      "checkedAt": "2026-12-27T13:32:33.872Z"
     }
   },
   {
@@ -5274,7 +5274,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:38.301Z"
+      "checkedAt": "2026-12-27T13:32:33.952Z"
     }
   },
   {
@@ -5303,7 +5303,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:39.685Z"
+      "checkedAt": "2026-12-27T13:32:37.128Z"
     }
   },
   {
@@ -5332,7 +5332,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:39.989Z"
+      "checkedAt": "2026-12-27T13:32:37.326Z"
     }
   },
   {
@@ -5361,7 +5361,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:40.669Z"
+      "checkedAt": "2026-12-27T13:32:37.503Z"
     }
   },
   {
@@ -5390,7 +5390,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:41.188Z"
+      "checkedAt": "2026-12-27T13:32:37.730Z"
     }
   },
   {
@@ -5419,7 +5419,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:41.499Z"
+      "checkedAt": "2026-12-27T13:32:37.999Z"
     }
   },
   {
@@ -5448,7 +5448,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:42.990Z"
+      "checkedAt": "2026-12-27T13:32:39.428Z"
     }
   },
   {
@@ -5477,7 +5477,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:43.174Z"
+      "checkedAt": "2026-12-27T13:32:39.633Z"
     }
   },
   {
@@ -5506,7 +5506,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:43.321Z"
+      "checkedAt": "2026-12-27T13:32:39.785Z"
     }
   },
   {
@@ -5525,9 +5525,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:34.972Z",
+    "discoveredAt": "2026-12-27T13:30:44.691Z",
     "firstDiscoveredAt": "2026-12-09T21:14:51.101Z",
-    "lastSeenAt": "2026-12-26T13:20:34.972Z",
+    "lastSeenAt": "2026-12-27T13:30:44.691Z",
     "queries": [
       "Instagram marketing tools"
     ],
@@ -5535,7 +5535,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:43.875Z"
+      "checkedAt": "2026-12-27T13:32:40.991Z"
     }
   },
   {
@@ -5564,7 +5564,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:44.057Z"
+      "checkedAt": "2026-12-27T13:32:41.108Z"
     }
   },
   {
@@ -5583,9 +5583,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:36.263Z",
+    "discoveredAt": "2026-12-27T13:30:46.059Z",
     "firstDiscoveredAt": "2026-12-10T22:58:55.716Z",
-    "lastSeenAt": "2026-12-26T13:20:36.263Z",
+    "lastSeenAt": "2026-12-27T13:30:46.059Z",
     "queries": [
       "Instagram downloader comparison"
     ],
@@ -5593,7 +5593,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:44.149Z"
+      "checkedAt": "2026-12-27T13:32:41.160Z"
     }
   },
   {
@@ -5622,7 +5622,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:45.955Z"
+      "checkedAt": "2026-12-27T13:32:43.643Z"
     }
   },
   {
@@ -5651,7 +5651,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:47.288Z"
+      "checkedAt": "2026-12-27T13:32:45.652Z"
     }
   },
   {
@@ -5681,7 +5681,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:22:47.383Z"
+      "checkedAt": "2026-12-27T13:32:45.674Z"
     }
   },
   {
@@ -5710,7 +5710,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:47.666Z"
+      "checkedAt": "2026-12-27T13:32:45.804Z"
     }
   },
   {
@@ -5739,7 +5739,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:48.011Z"
+      "checkedAt": "2026-12-27T13:32:46.022Z"
     }
   },
   {
@@ -5769,7 +5769,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:51.486Z"
+      "checkedAt": "2026-12-27T13:32:48.930Z"
     }
   },
   {
@@ -5798,7 +5798,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:53.786Z"
+      "checkedAt": "2026-12-27T13:32:50.860Z"
     }
   },
   {
@@ -5827,7 +5827,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:54.487Z"
+      "checkedAt": "2026-12-27T13:32:51.162Z"
     }
   },
   {
@@ -5856,7 +5856,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:54.637Z"
+      "checkedAt": "2026-12-27T13:32:51.278Z"
     }
   },
   {
@@ -5885,7 +5885,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:55.841Z"
+      "checkedAt": "2026-12-27T13:32:52.025Z"
     }
   },
   {
@@ -5914,7 +5914,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:56.048Z"
+      "checkedAt": "2026-12-27T13:32:52.396Z"
     }
   },
   {
@@ -5933,9 +5933,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:33.692Z",
+    "discoveredAt": "2026-12-27T13:30:43.417Z",
     "firstDiscoveredAt": "2026-09-09T11:31:29.314Z",
-    "lastSeenAt": "2026-12-26T13:20:33.692Z",
+    "lastSeenAt": "2026-12-27T13:30:43.417Z",
     "queries": [
       "best Instagram tools for creators"
     ],
@@ -5943,7 +5943,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:56.217Z"
+      "checkedAt": "2026-12-27T13:32:52.514Z"
     }
   },
   {
@@ -5973,7 +5973,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:57.176Z"
+      "checkedAt": "2026-12-27T13:32:53.256Z"
     }
   },
   {
@@ -6002,7 +6002,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:57.672Z"
+      "checkedAt": "2026-12-27T13:32:53.558Z"
     }
   },
   {
@@ -6021,9 +6021,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:31.946Z",
+    "discoveredAt": "2026-12-27T13:30:42.073Z",
     "firstDiscoveredAt": "2026-12-17T13:20:40.035Z",
-    "lastSeenAt": "2026-12-26T13:20:31.946Z",
+    "lastSeenAt": "2026-12-27T13:30:42.073Z",
     "queries": [
       "Instagram downloader tools"
     ],
@@ -6031,7 +6031,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:57.800Z"
+      "checkedAt": "2026-12-27T13:32:53.647Z"
     }
   },
   {
@@ -6060,7 +6060,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:58.114Z"
+      "checkedAt": "2026-12-27T13:32:53.852Z"
     }
   },
   {
@@ -6089,7 +6089,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:58.443Z"
+      "checkedAt": "2026-12-27T13:32:53.942Z"
     }
   },
   {
@@ -6108,9 +6108,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:38.428Z",
+    "discoveredAt": "2026-12-27T13:30:48.080Z",
     "firstDiscoveredAt": "2026-11-29T15:40:32.626Z",
-    "lastSeenAt": "2026-12-26T13:20:38.428Z",
+    "lastSeenAt": "2026-12-27T13:30:48.080Z",
     "queries": [
       "Instagram creator blog tools"
     ],
@@ -6118,7 +6118,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:22:59.932Z"
+      "checkedAt": "2026-12-27T13:32:55.187Z"
     }
   },
   {
@@ -6147,7 +6147,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:01.022Z"
+      "checkedAt": "2026-12-27T13:32:56.466Z"
     }
   },
   {
@@ -6176,7 +6176,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:01.759Z"
+      "checkedAt": "2026-12-27T13:32:57.006Z"
     }
   },
   {
@@ -6205,7 +6205,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:02.609Z"
+      "checkedAt": "2026-12-27T13:32:57.115Z"
     }
   },
   {
@@ -6224,9 +6224,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-25T13:58:57.596Z",
+    "discoveredAt": "2026-12-27T13:30:43.417Z",
     "firstDiscoveredAt": "2026-12-19T12:25:00.520Z",
-    "lastSeenAt": "2026-12-25T13:58:57.596Z",
+    "lastSeenAt": "2026-12-27T13:30:43.417Z",
     "queries": [
       "best Instagram tools for creators"
     ],
@@ -6234,7 +6234,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:03.168Z"
+      "checkedAt": "2026-12-27T13:32:57.740Z"
     }
   },
   {
@@ -6263,7 +6263,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:03.344Z"
+      "checkedAt": "2026-12-27T13:32:57.833Z"
     }
   },
   {
@@ -6282,9 +6282,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:34.972Z",
+    "discoveredAt": "2026-12-27T13:30:44.691Z",
     "firstDiscoveredAt": "2026-12-20T12:31:46.376Z",
-    "lastSeenAt": "2026-12-26T13:20:34.972Z",
+    "lastSeenAt": "2026-12-27T13:30:44.691Z",
     "queries": [
       "Instagram marketing tools"
     ],
@@ -6292,7 +6292,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:06.681Z"
+      "checkedAt": "2026-12-27T13:33:02.626Z"
     }
   },
   {
@@ -6305,9 +6305,9 @@
     "spamRisk": 5,
     "qualityScore": 76,
     "status": "qualified",
-    "discoveredAt": "2026-12-26T13:20:38.428Z",
+    "discoveredAt": "2026-12-27T13:30:48.080Z",
     "firstDiscoveredAt": "2026-08-14T15:59:52.098Z",
-    "lastSeenAt": "2026-12-26T13:20:38.428Z",
+    "lastSeenAt": "2026-12-27T13:30:48.080Z",
     "queries": [
       "best Instagram tools for creators",
       "Instagram marketing tools",
@@ -6322,7 +6322,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:08.207Z"
+      "checkedAt": "2026-12-27T13:33:03.896Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -6355,7 +6355,36 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:08.626Z"
+      "checkedAt": "2026-12-27T13:33:04.181Z"
+    }
+  },
+  {
+    "url": "https://birdeye.com/blog/instagram-tools",
+    "domain": "birdeye.com",
+    "title": "Instagram tools to level up your social game | Birdeye",
+    "snippet": "# What exactly are Instagram tools?\nImagine a virtual toolbox specifically designed to elevate your Instagram experience. That’s what Instagram tools are.\n\nSome tools help you plan and schedule content in advance, ensuring a consistent presence and optimal posting times.\n\nOthers delve into the analytical side, providing invaluable insights into audience demographics, engagement metrics, and more.\n\nGrowth-focused tools empower you to discover new followers and expand your reach organically. [...] Marketing tools go beyond basic content creation, offering features like ad creation, landing page building, and influencer marketing management.\n\nEditing tools enhance your visual content with filters, story templates, and animation options.\n\nThe benefits of incorporating these tools into your Instagram workflow are undeniable. [...] \n# The key to consistency: mastering Instagram scheduling tools\n## Popular Instagram scheduling tools\n2. Later: Known for its user-friendly interface and visual appeal, Later allows you to schedule posts, Stories, and Reels in advance. It suggests better posting times based on your audience demographics and historical data.\n3. Hootsuite: A popular social media management platform, Hootsuite allows you to schedule posts for Instagram alongside other social media channels like Facebook and Twitter. It is known to be a fairly robust solution with a deep feature set.",
+    "relevanceScore": 65,
+    "linkabilityScore": 89,
+    "editorialScore": 85,
+    "authorityScore": 55,
+    "spamRisk": 5,
+    "qualityScore": 76,
+    "status": "qualified",
+    "action": "draft-outreach",
+    "opportunityType": "resource-page",
+    "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
+    "directoryCandidate": false,
+    "discoveredAt": "2026-12-27T13:30:45.329Z",
+    "firstDiscoveredAt": "2026-11-29T15:40:27.093Z",
+    "lastSeenAt": "2026-12-27T13:30:45.329Z",
+    "queries": [
+      "social media tools Instagram"
+    ],
+    "backlink": {
+      "reachable": true,
+      "linked": false,
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T13:33:05.118Z"
     }
   },
   {
@@ -6380,7 +6409,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:08.986Z"
+      "checkedAt": "2026-12-27T13:33:05.294Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 81,
@@ -6413,7 +6442,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:09.151Z"
+      "checkedAt": "2026-12-27T13:33:05.380Z"
     }
   },
   {
@@ -6442,7 +6471,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:09.260Z"
+      "checkedAt": "2026-12-27T13:33:05.408Z"
     }
   },
   {
@@ -6471,7 +6500,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:09.368Z"
+      "checkedAt": "2026-12-27T13:33:05.565Z"
     }
   },
   {
@@ -6500,36 +6529,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:10.063Z"
-    }
-  },
-  {
-    "url": "https://birdeye.com/blog/instagram-tools",
-    "domain": "birdeye.com",
-    "title": "Instagram tools to level up your social game | Birdeye",
-    "snippet": "# What exactly are Instagram tools?\nImagine a virtual toolbox specifically designed to elevate your Instagram experience. That’s what Instagram tools are.\n\nSome tools help you plan and schedule content in advance, ensuring a consistent presence and optimal posting times.\n\nOthers delve into the analytical side, providing invaluable insights into audience demographics, engagement metrics, and more.\n\nGrowth-focused tools empower you to discover new followers and expand your reach organically. [...] \n# The key to consistency: mastering Instagram scheduling tools\n## Popular Instagram scheduling tools\n2. Later: Known for its user-friendly interface and visual appeal, Later allows you to schedule posts, Stories, and Reels in advance. It suggests better posting times based on your audience demographics and historical data.\n3. Hootsuite: A popular social media management platform, Hootsuite allows you to schedule posts for Instagram alongside other social media channels like Facebook and Twitter. It is known to be a fairly robust solution with a deep feature set.",
-    "relevanceScore": 57,
-    "linkabilityScore": 89,
-    "editorialScore": 85,
-    "authorityScore": 55,
-    "spamRisk": 5,
-    "qualityScore": 74,
-    "status": "qualified",
-    "action": "draft-outreach",
-    "opportunityType": "resource-page",
-    "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
-    "directoryCandidate": false,
-    "discoveredAt": "2026-12-25T13:58:59.554Z",
-    "firstDiscoveredAt": "2026-11-29T15:40:27.093Z",
-    "lastSeenAt": "2026-12-25T13:58:59.554Z",
-    "queries": [
-      "social media tools Instagram"
-    ],
-    "backlink": {
-      "reachable": true,
-      "linked": false,
-      "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:10.853Z"
+      "checkedAt": "2026-12-27T13:33:06.052Z"
     }
   },
   {
@@ -6553,10 +6553,10 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "backlink": {
-      "reachable": true,
+      "reachable": false,
       "linked": false,
-      "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:12.126Z"
+      "error": "The operation was aborted due to timeout",
+      "checkedAt": "2026-12-27T13:33:16.052Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -6589,7 +6589,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:12.349Z"
+      "checkedAt": "2026-12-27T13:33:16.145Z"
     }
   },
   {
@@ -6619,7 +6619,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:12.598Z"
+      "checkedAt": "2026-12-27T13:33:16.273Z"
     }
   },
   {
@@ -6649,7 +6649,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:12.876Z"
+      "checkedAt": "2026-12-27T13:33:16.479Z"
     }
   },
   {
@@ -6678,7 +6678,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:13.120Z"
+      "checkedAt": "2026-12-27T13:33:16.702Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -6712,7 +6712,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:15.052Z"
+      "checkedAt": "2026-12-27T13:33:17.909Z"
     }
   },
   {
@@ -6742,7 +6742,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:16.448Z"
+      "checkedAt": "2026-12-27T13:33:19.155Z"
     }
   },
   {
@@ -6772,7 +6772,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:16.949Z"
+      "checkedAt": "2026-12-27T13:33:19.812Z"
     }
   },
   {
@@ -6801,7 +6801,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 410,
-      "checkedAt": "2026-12-26T13:23:17.571Z"
+      "checkedAt": "2026-12-27T13:33:20.414Z"
     }
   },
   {
@@ -6820,9 +6820,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-25T13:59:01.564Z",
+    "discoveredAt": "2026-12-27T13:30:47.401Z",
     "firstDiscoveredAt": "2026-11-28T15:39:07.400Z",
-    "lastSeenAt": "2026-12-25T13:59:01.564Z",
+    "lastSeenAt": "2026-12-27T13:30:47.401Z",
     "queries": [
       "best Instagram tools for creators",
       "Instagram creator blog tools",
@@ -6832,7 +6832,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:18.163Z"
+      "checkedAt": "2026-12-27T13:33:20.804Z"
     }
   },
   {
@@ -6862,7 +6862,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:18.261Z"
+      "checkedAt": "2026-12-27T13:33:21.009Z"
     }
   },
   {
@@ -6891,7 +6891,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:18.275Z"
+      "checkedAt": "2026-12-27T13:33:21.019Z"
     }
   },
   {
@@ -6921,7 +6921,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 404,
-      "checkedAt": "2026-12-26T13:23:18.470Z"
+      "checkedAt": "2026-12-27T13:33:21.178Z"
     }
   },
   {
@@ -6951,7 +6951,7 @@
       "reachable": false,
       "linked": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-26T13:23:18.585Z"
+      "checkedAt": "2026-12-27T13:33:21.263Z"
     }
   },
   {
@@ -6977,7 +6977,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:18.974Z"
+      "checkedAt": "2026-12-27T13:33:21.509Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 81,
@@ -7008,7 +7008,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:19.124Z"
+      "checkedAt": "2026-12-27T13:33:21.571Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -7037,7 +7037,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:19.523Z"
+      "checkedAt": "2026-12-27T13:33:21.867Z"
     },
     "linkabilityScore": 89,
     "authorityScore": 55,
@@ -7070,7 +7070,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:23:19.609Z"
+      "checkedAt": "2026-12-27T13:33:21.921Z"
     }
   },
   {
@@ -7100,7 +7100,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:19.958Z"
+      "checkedAt": "2026-12-27T13:33:22.108Z"
     }
   },
   {
@@ -7129,7 +7129,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:20.060Z"
+      "checkedAt": "2026-12-27T13:33:22.200Z"
     }
   },
   {
@@ -7158,7 +7158,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:21.413Z"
+      "checkedAt": "2026-12-27T13:33:23.525Z"
     }
   },
   {
@@ -7187,7 +7187,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:21.607Z"
+      "checkedAt": "2026-12-27T13:33:23.752Z"
     }
   },
   {
@@ -7217,7 +7217,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:23:21.684Z"
+      "checkedAt": "2026-12-27T13:33:23.832Z"
     }
   },
   {
@@ -7246,7 +7246,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:23:21.768Z"
+      "checkedAt": "2026-12-27T13:33:23.878Z"
     }
   },
   {
@@ -7275,7 +7275,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 429,
-      "checkedAt": "2026-12-26T13:23:21.931Z"
+      "checkedAt": "2026-12-27T13:33:23.972Z"
     }
   },
   {
@@ -7304,7 +7304,7 @@
       "reachable": false,
       "linked": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-26T13:23:22.019Z"
+      "checkedAt": "2026-12-27T13:33:24.041Z"
     }
   },
   {
@@ -7333,7 +7333,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:23.853Z"
+      "checkedAt": "2026-12-27T13:33:24.792Z"
     }
   },
   {
@@ -7362,7 +7362,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:24.641Z"
+      "checkedAt": "2026-12-27T13:33:25.249Z"
     }
   },
   {
@@ -7391,7 +7391,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:25.068Z"
+      "checkedAt": "2026-12-27T13:33:25.466Z"
     }
   },
   {
@@ -7422,7 +7422,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:25.179Z"
+      "checkedAt": "2026-12-27T13:33:25.503Z"
     }
   },
   {
@@ -7451,7 +7451,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:27.469Z"
+      "checkedAt": "2026-12-27T13:33:28.373Z"
     }
   },
   {
@@ -7481,7 +7481,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:29.971Z"
+      "checkedAt": "2026-12-27T13:33:30.694Z"
     }
   },
   {
@@ -7510,7 +7510,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:31.287Z"
+      "checkedAt": "2026-12-27T13:33:31.781Z"
     }
   },
   {
@@ -7539,7 +7539,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:23:31.339Z"
+      "checkedAt": "2026-12-27T13:33:31.819Z"
     }
   },
   {
@@ -7568,7 +7568,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:31.971Z"
+      "checkedAt": "2026-12-27T13:33:32.200Z"
     }
   },
   {
@@ -7597,7 +7597,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:23:32.045Z"
+      "checkedAt": "2026-12-27T13:33:32.287Z"
     }
   },
   {
@@ -7626,7 +7626,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:32.214Z"
+      "checkedAt": "2026-12-27T13:33:32.390Z"
     }
   },
   {
@@ -7655,7 +7655,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:32.395Z"
+      "checkedAt": "2026-12-27T13:33:32.500Z"
     }
   },
   {
@@ -7684,7 +7684,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:32.665Z"
+      "checkedAt": "2026-12-27T13:33:32.678Z"
     }
   },
   {
@@ -7713,7 +7713,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:32.793Z"
+      "checkedAt": "2026-12-27T13:33:32.835Z"
     }
   },
   {
@@ -7742,7 +7742,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:37.848Z"
+      "checkedAt": "2026-12-27T13:33:35.341Z"
     }
   },
   {
@@ -7771,7 +7771,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:39.550Z"
+      "checkedAt": "2026-12-27T13:33:36.824Z"
     }
   },
   {
@@ -7800,7 +7800,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:42.501Z"
+      "checkedAt": "2026-12-27T13:33:38.594Z"
     }
   },
   {
@@ -7829,7 +7829,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:48.247Z"
+      "checkedAt": "2026-12-27T13:33:38.839Z"
     }
   },
   {
@@ -7855,7 +7855,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:48.493Z"
+      "checkedAt": "2026-12-27T13:33:38.951Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -7889,7 +7889,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:48.900Z"
+      "checkedAt": "2026-12-27T13:33:39.288Z"
     }
   },
   {
@@ -7918,7 +7918,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:48.977Z"
+      "checkedAt": "2026-12-27T13:33:39.315Z"
     }
   },
   {
@@ -7947,7 +7947,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:48.990Z"
+      "checkedAt": "2026-12-27T13:33:39.324Z"
     }
   },
   {
@@ -7976,7 +7976,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:49.026Z"
+      "checkedAt": "2026-12-27T13:33:39.428Z"
     }
   },
   {
@@ -8005,7 +8005,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:49.042Z"
+      "checkedAt": "2026-12-27T13:33:39.435Z"
     }
   },
   {
@@ -8034,7 +8034,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:51.173Z"
+      "checkedAt": "2026-12-27T13:33:40.252Z"
     }
   },
   {
@@ -8065,7 +8065,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:23:51.772Z"
+      "checkedAt": "2026-12-27T13:33:40.775Z"
     }
   },
   {
@@ -8095,7 +8095,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:23:51.801Z"
+      "checkedAt": "2026-12-27T13:33:40.793Z"
     }
   },
   {
@@ -8124,7 +8124,7 @@
       "reachable": false,
       "linked": false,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-26T13:24:01.802Z"
+      "checkedAt": "2026-12-27T13:33:50.793Z"
     }
   },
   {
@@ -8153,7 +8153,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:04.603Z"
+      "checkedAt": "2026-12-27T13:33:52.010Z"
     }
   },
   {
@@ -8182,7 +8182,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:05.723Z"
+      "checkedAt": "2026-12-27T13:33:52.571Z"
     }
   },
   {
@@ -8211,7 +8211,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:06.680Z"
+      "checkedAt": "2026-12-27T13:33:53.043Z"
     }
   },
   {
@@ -8230,9 +8230,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:33.692Z",
+    "discoveredAt": "2026-12-27T13:30:43.416Z",
     "firstDiscoveredAt": "2026-10-06T13:24:40.332Z",
-    "lastSeenAt": "2026-12-26T13:20:33.692Z",
+    "lastSeenAt": "2026-12-27T13:30:43.416Z",
     "queries": [
       "best Instagram tools for creators"
     ],
@@ -8240,7 +8240,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:06.809Z"
+      "checkedAt": "2026-12-27T13:33:53.113Z"
     }
   },
   {
@@ -8269,7 +8269,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:07.892Z"
+      "checkedAt": "2026-12-27T13:33:55.322Z"
     }
   },
   {
@@ -8298,7 +8298,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:10.212Z"
+      "checkedAt": "2026-12-27T13:33:57.418Z"
     }
   },
   {
@@ -8327,7 +8327,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:24:10.253Z"
+      "checkedAt": "2026-12-27T13:33:57.444Z"
     }
   },
   {
@@ -8356,7 +8356,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:24:10.283Z"
+      "checkedAt": "2026-12-27T13:33:57.461Z"
     }
   },
   {
@@ -8385,7 +8385,7 @@
       "reachable": false,
       "linked": false,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-26T13:24:20.283Z"
+      "checkedAt": "2026-12-27T13:34:07.462Z"
     }
   },
   {
@@ -8404,9 +8404,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-24T14:01:13.169Z",
+    "discoveredAt": "2026-12-27T13:30:48.656Z",
     "firstDiscoveredAt": "2026-11-29T15:40:33.741Z",
-    "lastSeenAt": "2026-12-24T14:01:13.169Z",
+    "lastSeenAt": "2026-12-27T13:30:48.656Z",
     "queries": [
       "Instagram tools directory submit"
     ],
@@ -8414,7 +8414,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:20.402Z"
+      "checkedAt": "2026-12-27T13:34:07.616Z"
     }
   },
   {
@@ -8443,7 +8443,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:20.813Z"
+      "checkedAt": "2026-12-27T13:34:07.705Z"
     }
   },
   {
@@ -8472,7 +8472,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:20.899Z"
+      "checkedAt": "2026-12-27T13:34:07.809Z"
     }
   },
   {
@@ -8501,7 +8501,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:24.227Z"
+      "checkedAt": "2026-12-27T13:34:10.611Z"
     }
   },
   {
@@ -8530,7 +8530,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:24.323Z"
+      "checkedAt": "2026-12-27T13:34:10.707Z"
     }
   },
   {
@@ -8559,7 +8559,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:26.381Z"
+      "checkedAt": "2026-12-27T13:34:12.614Z"
     }
   },
   {
@@ -8588,7 +8588,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:26.887Z"
+      "checkedAt": "2026-12-27T13:34:12.985Z"
     }
   },
   {
@@ -8617,7 +8617,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:26.999Z"
+      "checkedAt": "2026-12-27T13:34:13.091Z"
     }
   },
   {
@@ -8646,7 +8646,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:27.115Z"
+      "checkedAt": "2026-12-27T13:34:13.124Z"
     }
   },
   {
@@ -8675,7 +8675,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:31.244Z"
+      "checkedAt": "2026-12-27T13:34:16.969Z"
     }
   },
   {
@@ -8704,7 +8704,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:32.006Z"
+      "checkedAt": "2026-12-27T13:34:19.787Z"
     }
   },
   {
@@ -8733,7 +8733,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:33.359Z"
+      "checkedAt": "2026-12-27T13:34:20.780Z"
     }
   },
   {
@@ -8762,7 +8762,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:33.933Z"
+      "checkedAt": "2026-12-27T13:34:21.119Z"
     }
   },
   {
@@ -8791,7 +8791,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:34.927Z"
+      "checkedAt": "2026-12-27T13:34:22.563Z"
     }
   },
   {
@@ -8810,9 +8810,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:38.428Z",
+    "discoveredAt": "2026-12-27T13:30:48.080Z",
     "firstDiscoveredAt": "2026-11-29T15:40:32.626Z",
-    "lastSeenAt": "2026-12-26T13:20:38.428Z",
+    "lastSeenAt": "2026-12-27T13:30:48.080Z",
     "queries": [
       "Instagram creator blog tools",
       "best Instagram tools for creators"
@@ -8821,7 +8821,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:36.232Z"
+      "checkedAt": "2026-12-27T13:34:24.276Z"
     }
   },
   {
@@ -8850,7 +8850,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:24:36.269Z"
+      "checkedAt": "2026-12-27T13:34:24.294Z"
     }
   },
   {
@@ -8879,7 +8879,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:36.490Z"
+      "checkedAt": "2026-12-27T13:34:24.515Z"
     }
   },
   {
@@ -8898,9 +8898,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-18T12:57:10.537Z",
+    "discoveredAt": "2026-12-27T13:30:45.329Z",
     "firstDiscoveredAt": "2026-12-08T18:41:29.678Z",
-    "lastSeenAt": "2026-12-18T12:57:10.537Z",
+    "lastSeenAt": "2026-12-27T13:30:45.329Z",
     "queries": [
       "Instagram tools resource page",
       "social media tools Instagram"
@@ -8909,7 +8909,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:36.859Z"
+      "checkedAt": "2026-12-27T13:34:24.733Z"
     }
   },
   {
@@ -8938,7 +8938,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:24:36.872Z"
+      "checkedAt": "2026-12-27T13:34:24.740Z"
     }
   },
   {
@@ -8967,7 +8967,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:37.320Z"
+      "checkedAt": "2026-12-27T13:34:25.269Z"
     }
   },
   {
@@ -8996,7 +8996,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:43.493Z"
+      "checkedAt": "2026-12-27T13:34:28.115Z"
     }
   },
   {
@@ -9025,7 +9025,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:43.587Z"
+      "checkedAt": "2026-12-27T13:34:28.309Z"
     }
   },
   {
@@ -9054,7 +9054,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:44.240Z"
+      "checkedAt": "2026-12-27T13:34:28.360Z"
     }
   },
   {
@@ -9073,9 +9073,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:38.428Z",
+    "discoveredAt": "2026-12-27T13:30:48.080Z",
     "firstDiscoveredAt": "2026-12-11T23:41:10.506Z",
-    "lastSeenAt": "2026-12-26T13:20:38.428Z",
+    "lastSeenAt": "2026-12-27T13:30:48.080Z",
     "queries": [
       "Instagram creator blog tools"
     ],
@@ -9083,7 +9083,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:45.005Z"
+      "checkedAt": "2026-12-27T13:34:28.896Z"
     }
   },
   {
@@ -9112,7 +9112,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:24:45.108Z"
+      "checkedAt": "2026-12-27T13:34:28.965Z"
     }
   },
   {
@@ -9141,7 +9141,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:24:45.151Z"
+      "checkedAt": "2026-12-27T13:34:28.990Z"
     }
   },
   {
@@ -9170,7 +9170,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:45.865Z"
+      "checkedAt": "2026-12-27T13:34:29.461Z"
     }
   },
   {
@@ -9189,9 +9189,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:34.322Z",
+    "discoveredAt": "2026-12-27T13:30:43.981Z",
     "firstDiscoveredAt": "2026-12-16T17:22:05.435Z",
-    "lastSeenAt": "2026-12-26T13:20:34.322Z",
+    "lastSeenAt": "2026-12-27T13:30:43.981Z",
     "queries": [
       "Instagram creator resources"
     ],
@@ -9199,7 +9199,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:45.986Z"
+      "checkedAt": "2026-12-27T13:34:29.570Z"
     }
   },
   {
@@ -9228,7 +9228,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:46.396Z"
+      "checkedAt": "2026-12-27T13:34:29.887Z"
     }
   },
   {
@@ -9257,7 +9257,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:46.778Z"
+      "checkedAt": "2026-12-27T13:34:30.143Z"
     }
   },
   {
@@ -9286,7 +9286,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:48.761Z"
+      "checkedAt": "2026-12-27T13:34:32.114Z"
     }
   },
   {
@@ -9305,9 +9305,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:34.972Z",
+    "discoveredAt": "2026-12-27T13:30:44.691Z",
     "firstDiscoveredAt": "2026-12-02T02:52:04.714Z",
-    "lastSeenAt": "2026-12-26T13:20:34.972Z",
+    "lastSeenAt": "2026-12-27T13:30:44.691Z",
     "queries": [
       "Instagram marketing tools"
     ],
@@ -9315,7 +9315,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:50.495Z"
+      "checkedAt": "2026-12-27T13:34:32.987Z"
     }
   },
   {
@@ -9344,7 +9344,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:51.126Z"
+      "checkedAt": "2026-12-27T13:34:35.910Z"
     }
   },
   {
@@ -9373,7 +9373,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:24:51.233Z"
+      "checkedAt": "2026-12-27T13:34:35.967Z"
     }
   },
   {
@@ -9398,7 +9398,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:51.536Z"
+      "checkedAt": "2026-12-27T13:34:36.295Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -9431,7 +9431,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 410,
-      "checkedAt": "2026-12-26T13:24:52.538Z"
+      "checkedAt": "2026-12-27T13:34:38.067Z"
     }
   },
   {
@@ -9460,7 +9460,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:52.733Z"
+      "checkedAt": "2026-12-27T13:34:38.178Z"
     }
   },
   {
@@ -9490,7 +9490,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:53.063Z"
+      "checkedAt": "2026-12-27T13:34:38.355Z"
     }
   },
   {
@@ -9519,7 +9519,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:53.464Z"
+      "checkedAt": "2026-12-27T13:34:39.315Z"
     }
   },
   {
@@ -9548,7 +9548,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:53.735Z"
+      "checkedAt": "2026-12-27T13:34:39.472Z"
     }
   },
   {
@@ -9577,7 +9577,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:57.272Z"
+      "checkedAt": "2026-12-27T13:34:40.445Z"
     }
   },
   {
@@ -9606,7 +9606,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:58.209Z"
+      "checkedAt": "2026-12-27T13:34:41.382Z"
     }
   },
   {
@@ -9635,7 +9635,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:58.685Z"
+      "checkedAt": "2026-12-27T13:34:41.865Z"
     }
   },
   {
@@ -9664,7 +9664,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:59.008Z"
+      "checkedAt": "2026-12-27T13:34:41.952Z"
     }
   },
   {
@@ -9694,7 +9694,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:59.302Z"
+      "checkedAt": "2026-12-27T13:34:42.110Z"
     }
   },
   {
@@ -9724,7 +9724,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:24:59.622Z"
+      "checkedAt": "2026-12-27T13:34:42.280Z"
     }
   },
   {
@@ -9753,7 +9753,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:00.874Z"
+      "checkedAt": "2026-12-27T13:34:43.312Z"
     }
   },
   {
@@ -9782,7 +9782,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:01.308Z"
+      "checkedAt": "2026-12-27T13:34:43.813Z"
     }
   },
   {
@@ -9811,7 +9811,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:01.698Z"
+      "checkedAt": "2026-12-27T13:34:43.969Z"
     }
   },
   {
@@ -9830,9 +9830,9 @@
     "opportunityType": "editorial-mention",
     "pitchAngle": "Offer InstaFetch as a relevant example where the article already discusses Instagram download workflows.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:36.263Z",
+    "discoveredAt": "2026-12-27T13:30:46.058Z",
     "firstDiscoveredAt": "2026-12-10T22:58:55.716Z",
-    "lastSeenAt": "2026-12-26T13:20:36.263Z",
+    "lastSeenAt": "2026-12-27T13:30:46.058Z",
     "queries": [
       "Instagram downloader comparison"
     ],
@@ -9840,7 +9840,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 404,
-      "checkedAt": "2026-12-26T13:25:01.966Z"
+      "checkedAt": "2026-12-27T13:34:44.153Z"
     }
   },
   {
@@ -9869,7 +9869,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:02.247Z"
+      "checkedAt": "2026-12-27T13:34:44.256Z"
     }
   },
   {
@@ -9888,9 +9888,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:34.972Z",
+    "discoveredAt": "2026-12-27T13:30:44.691Z",
     "firstDiscoveredAt": "2026-12-23T13:58:25.832Z",
-    "lastSeenAt": "2026-12-26T13:20:34.972Z",
+    "lastSeenAt": "2026-12-27T13:30:44.691Z",
     "queries": [
       "Instagram marketing tools"
     ],
@@ -9898,7 +9898,36 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:02.630Z"
+      "checkedAt": "2026-12-27T13:34:44.426Z"
+    }
+  },
+  {
+    "url": "http://buffer.com/resources/free-instagram-tools",
+    "domain": "buffer.com",
+    "title": "24 Free Instagram Tools to Grow Your Following",
+    "snippet": "# 24 Free Instagram Tools to Help Grow Your Account in 2026\n## Key takeaways\n* Visuals and video: Canva and CapCut are great for free, high-quality Instagram design and reel editing.\n* Efficiency: Tools like Buffer or Meta Business Suite can help you schedule content to stay consistent and save you hours on manual posting.\n* Data-driven growth: Instagram’s native insights and SparkToro can help to understand audience behavior and niche trends. [...] \n#### Jump to a section:\n* Instagram content creation tools\n* Instagram scheduling tools\n* Instagram analytics tools\n* Audience research and hashtag tools\n* Engagement and community management tools\n* Link-in-bio and microsite tools\n* Pick one or two tools to get started\n* FAQ about free Instagram tools\n* More Instagram resources",
+    "relevanceScore": 57,
+    "linkabilityScore": 81,
+    "editorialScore": 85,
+    "authorityScore": 65,
+    "spamRisk": 5,
+    "qualityScore": 73,
+    "status": "qualified",
+    "action": "draft-outreach",
+    "opportunityType": "resource-page",
+    "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
+    "directoryCandidate": false,
+    "discoveredAt": "2026-12-27T13:30:47.401Z",
+    "firstDiscoveredAt": "2026-12-19T12:25:04.866Z",
+    "lastSeenAt": "2026-12-27T13:30:47.401Z",
+    "queries": [
+      "Instagram tools resource page"
+    ],
+    "backlink": {
+      "reachable": true,
+      "linked": false,
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T13:34:44.497Z"
     }
   },
   {
@@ -9917,9 +9946,9 @@
     "opportunityType": "editorial-mention",
     "pitchAngle": "Offer InstaFetch as a relevant example where the article already discusses Instagram download workflows.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-20T12:31:47.714Z",
+    "discoveredAt": "2026-12-27T13:30:46.058Z",
     "firstDiscoveredAt": "2026-08-21T07:11:41.411Z",
-    "lastSeenAt": "2026-12-20T12:31:47.714Z",
+    "lastSeenAt": "2026-12-27T13:30:46.058Z",
     "queries": [
       "Instagram downloader comparison"
     ],
@@ -9927,7 +9956,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:02.781Z"
+      "checkedAt": "2026-12-27T13:34:44.686Z"
     }
   },
   {
@@ -9956,7 +9985,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:02.969Z"
+      "checkedAt": "2026-12-27T13:34:44.795Z"
     }
   },
   {
@@ -9989,7 +10018,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:03.130Z"
+      "checkedAt": "2026-12-27T13:34:44.932Z"
     }
   },
   {
@@ -10019,14 +10048,14 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:03.241Z"
+      "checkedAt": "2026-12-27T13:34:45.002Z"
     }
   },
   {
     "url": "https://creatortrail.com/best-instagram-tools-creators-2026",
     "domain": "creatortrail.com",
     "title": "Best Instagram Tools for Creators in 2026",
-    "snippet": "# 3. Later\nLater is the go-to tool for visual content planning. Integrating with Instagram’s native suite, Later allows you to preview and schedule posts with ease. The drag-and-drop interface is a godsend for visual planners and grid designers.\n- Features: Visual content planner, scheduling tool, analytics.\n- Pros: Visual interface, easy to plan and pivot content.\n- Cons: Limited free version, some advanced features behind a paywall. [...] \n# 5. Unfold\nUnfold brings your stories to life. Known for chic templates and aesthetic design options, it’s a must-have for a polished Instagram presence. The tool continuously updates its design packs, keeping things fresh and aligned with trends.\n- Features: Instagram Stories templates, design packs, story-editing tools.\n- Pros: Sleek designs, easy to use, consistently updated with new features.\n- Cons: Some premium templates require purchases. [...] \n\n# Final Verdict\nChoosing the right tools depends on your needs as a creator. For consistent engagement, Buffer and Hootsuite are unbeatable. Visual artists will find Canva and Unfold essential. For those who need comprehensive planning, Later is ideal. While no single tool can do it all, a curated collection tailored to your goals will certainly propel your Instagram presence forward.\n\nTest everything. Trust nothing. — Alex\n\nAlex",
+    "snippet": "# 3. Later\nLater is the go-to tool for visual content planning. Integrating with Instagram’s native suite, Later allows you to preview and schedule posts with ease. The drag-and-drop interface is a godsend for visual planners and grid designers.\n- Features: Visual content planner, scheduling tool, analytics.\n- Pros: Visual interface, easy to plan and pivot content.\n- Cons: Limited free version, some advanced features behind a paywall. [...] \n# Final Verdict\nChoosing the right tools depends on your needs as a creator. For consistent engagement, Buffer and Hootsuite are unbeatable. Visual artists will find Canva and Unfold essential. For those who need comprehensive planning, Later is ideal. While no single tool can do it all, a curated collection tailored to your goals will certainly propel your Instagram presence forward.\n\nTest everything. Trust nothing. — Alex\n\nAlex",
     "relevanceScore": 49,
     "linkabilityScore": 89,
     "editorialScore": 85,
@@ -10038,9 +10067,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:33.692Z",
+    "discoveredAt": "2026-12-27T13:30:43.417Z",
     "firstDiscoveredAt": "2026-11-28T15:39:07.400Z",
-    "lastSeenAt": "2026-12-26T13:20:33.692Z",
+    "lastSeenAt": "2026-12-27T13:30:43.417Z",
     "queries": [
       "best Instagram tools for creators"
     ],
@@ -10048,7 +10077,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:03.600Z"
+      "checkedAt": "2026-12-27T13:34:45.139Z"
     }
   },
   {
@@ -10077,7 +10106,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:06.704Z"
+      "checkedAt": "2026-12-27T13:34:46.480Z"
     }
   },
   {
@@ -10106,7 +10135,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:07.464Z"
+      "checkedAt": "2026-12-27T13:34:47.171Z"
     }
   },
   {
@@ -10135,7 +10164,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 410,
-      "checkedAt": "2026-12-26T13:25:07.536Z"
+      "checkedAt": "2026-12-27T13:34:47.781Z"
     }
   },
   {
@@ -10164,7 +10193,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:08.748Z"
+      "checkedAt": "2026-12-27T13:34:48.363Z"
     }
   },
   {
@@ -10193,7 +10222,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:08.838Z"
+      "checkedAt": "2026-12-27T13:34:48.438Z"
     }
   },
   {
@@ -10225,7 +10254,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:09.344Z"
+      "checkedAt": "2026-12-27T13:34:48.820Z"
     }
   },
   {
@@ -10254,7 +10283,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:10.358Z"
+      "checkedAt": "2026-12-27T13:34:49.133Z"
     }
   },
   {
@@ -10283,7 +10312,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:10.696Z"
+      "checkedAt": "2026-12-27T13:34:49.624Z"
     }
   },
   {
@@ -10312,7 +10341,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:11.461Z"
+      "checkedAt": "2026-12-27T13:34:50.258Z"
     }
   },
   {
@@ -10341,7 +10370,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:11.750Z"
+      "checkedAt": "2026-12-27T13:34:50.388Z"
     }
   },
   {
@@ -10370,7 +10399,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:13.407Z"
+      "checkedAt": "2026-12-27T13:34:51.897Z"
     }
   },
   {
@@ -10399,7 +10428,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:13.607Z"
+      "checkedAt": "2026-12-27T13:34:52.611Z"
     }
   },
   {
@@ -10428,7 +10457,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:13.724Z"
+      "checkedAt": "2026-12-27T13:34:52.687Z"
     }
   },
   {
@@ -10457,7 +10486,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:13.822Z"
+      "checkedAt": "2026-12-27T13:34:52.756Z"
     }
   },
   {
@@ -10486,7 +10515,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:13.934Z"
+      "checkedAt": "2026-12-27T13:34:52.867Z"
     }
   },
   {
@@ -10515,7 +10544,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:14.248Z"
+      "checkedAt": "2026-12-27T13:34:53.094Z"
     }
   },
   {
@@ -10548,7 +10577,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:15.166Z"
+      "checkedAt": "2026-12-27T13:34:54.046Z"
     }
   },
   {
@@ -10577,7 +10606,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:15.532Z"
+      "checkedAt": "2026-12-27T13:34:54.449Z"
     }
   },
   {
@@ -10606,7 +10635,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:15.622Z"
+      "checkedAt": "2026-12-27T13:34:54.499Z"
     }
   },
   {
@@ -10635,7 +10664,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:16.511Z"
+      "checkedAt": "2026-12-27T13:34:55.474Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 89,
@@ -10668,7 +10697,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:17.528Z"
+      "checkedAt": "2026-12-27T13:34:55.649Z"
     }
   },
   {
@@ -10697,7 +10726,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:17.928Z"
+      "checkedAt": "2026-12-27T13:34:55.783Z"
     }
   },
   {
@@ -10726,7 +10755,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:18.037Z"
+      "checkedAt": "2026-12-27T13:34:55.866Z"
     }
   },
   {
@@ -10755,7 +10784,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:18.133Z"
+      "checkedAt": "2026-12-27T13:34:55.948Z"
     }
   },
   {
@@ -10774,9 +10803,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-26T13:20:39.041Z",
+    "discoveredAt": "2026-12-27T13:30:48.656Z",
     "firstDiscoveredAt": "2026-11-29T15:40:33.741Z",
-    "lastSeenAt": "2026-12-26T13:20:39.041Z",
+    "lastSeenAt": "2026-12-27T13:30:48.656Z",
     "queries": [
       "Instagram tools directory submit",
       "Instagram tools resource page"
@@ -10785,7 +10814,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:18.249Z"
+      "checkedAt": "2026-12-27T13:34:56.028Z"
     }
   },
   {
@@ -10814,7 +10843,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:19.178Z"
+      "checkedAt": "2026-12-27T13:34:57.065Z"
     }
   },
   {
@@ -10843,7 +10872,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:19.367Z"
+      "checkedAt": "2026-12-27T13:34:57.246Z"
     }
   },
   {
@@ -10872,7 +10901,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:20.576Z"
+      "checkedAt": "2026-12-27T13:34:58.175Z"
     }
   },
   {
@@ -10901,7 +10930,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:20.597Z"
+      "checkedAt": "2026-12-27T13:34:58.193Z"
     }
   },
   {
@@ -10930,7 +10959,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:21.236Z"
+      "checkedAt": "2026-12-27T13:34:58.445Z"
     }
   },
   {
@@ -10959,7 +10988,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:21.385Z"
+      "checkedAt": "2026-12-27T13:34:58.575Z"
     }
   },
   {
@@ -10988,7 +11017,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:21.632Z"
+      "checkedAt": "2026-12-27T13:34:58.896Z"
     }
   },
   {
@@ -11017,7 +11046,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 404,
-      "checkedAt": "2026-12-26T13:25:22.863Z"
+      "checkedAt": "2026-12-27T13:34:59.871Z"
     }
   },
   {
@@ -11046,7 +11075,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:23.495Z"
+      "checkedAt": "2026-12-27T13:35:00.479Z"
     }
   },
   {
@@ -11075,7 +11104,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:23.652Z"
+      "checkedAt": "2026-12-27T13:35:00.566Z"
     }
   },
   {
@@ -11104,7 +11133,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:23.691Z"
+      "checkedAt": "2026-12-27T13:35:00.587Z"
     }
   },
   {
@@ -11133,7 +11162,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:25.018Z"
+      "checkedAt": "2026-12-27T13:35:01.725Z"
     }
   },
   {
@@ -11162,7 +11191,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:25.091Z"
+      "checkedAt": "2026-12-27T13:35:01.788Z"
     }
   },
   {
@@ -11191,7 +11220,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:25.520Z"
+      "checkedAt": "2026-12-27T13:35:02.724Z"
     }
   },
   {
@@ -11220,7 +11249,7 @@
       "reachable": false,
       "linked": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-26T13:25:25.632Z"
+      "checkedAt": "2026-12-27T13:35:02.774Z"
     }
   },
   {
@@ -11248,8 +11277,8 @@
     "backlink": {
       "reachable": false,
       "linked": false,
-      "httpStatus": 429,
-      "checkedAt": "2026-12-26T13:25:25.771Z"
+      "httpStatus": 404,
+      "checkedAt": "2026-12-27T13:35:02.904Z"
     }
   },
   {
@@ -11278,7 +11307,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:25.997Z"
+      "checkedAt": "2026-12-27T13:35:03.451Z"
     }
   },
   {
@@ -11307,7 +11336,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:28.292Z"
+      "checkedAt": "2026-12-27T13:35:04.238Z"
     }
   },
   {
@@ -11320,9 +11349,9 @@
     "spamRisk": 5,
     "qualityScore": 71,
     "status": "qualified",
-    "discoveredAt": "2026-12-26T13:20:37.785Z",
+    "discoveredAt": "2026-12-27T13:30:47.401Z",
     "firstDiscoveredAt": "2026-08-14T15:59:59.471Z",
-    "lastSeenAt": "2026-12-26T13:20:37.785Z",
+    "lastSeenAt": "2026-12-27T13:30:47.401Z",
     "queries": [
       "Instagram tools resource page",
       "Instagram tools directory submit",
@@ -11334,7 +11363,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:29.182Z"
+      "checkedAt": "2026-12-27T13:35:04.905Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 81,
@@ -11357,9 +11386,9 @@
     "opportunityType": "resource-page",
     "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:37.785Z",
+    "discoveredAt": "2026-12-27T13:30:47.401Z",
     "firstDiscoveredAt": "2026-12-08T18:41:25.881Z",
-    "lastSeenAt": "2026-12-26T13:20:37.785Z",
+    "lastSeenAt": "2026-12-27T13:30:47.401Z",
     "queries": [
       "social media tools Instagram",
       "Instagram tools resource page"
@@ -11368,7 +11397,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:29.492Z"
+      "checkedAt": "2026-12-27T13:35:05.157Z"
     }
   },
   {
@@ -11397,7 +11426,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:29.620Z"
+      "checkedAt": "2026-12-27T13:35:05.181Z"
     }
   },
   {
@@ -11426,7 +11455,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:29.639Z"
+      "checkedAt": "2026-12-27T13:35:05.189Z"
     }
   },
   {
@@ -11455,7 +11484,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:31.188Z"
+      "checkedAt": "2026-12-27T13:35:06.907Z"
     }
   },
   {
@@ -11484,7 +11513,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:31.609Z"
+      "checkedAt": "2026-12-27T13:35:07.266Z"
     }
   },
   {
@@ -11513,7 +11542,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:31.693Z"
+      "checkedAt": "2026-12-27T13:35:07.327Z"
     }
   },
   {
@@ -11542,7 +11571,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:37.048Z"
+      "checkedAt": "2026-12-27T13:35:07.463Z"
     }
   },
   {
@@ -11571,7 +11600,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:37.652Z"
+      "checkedAt": "2026-12-27T13:35:07.858Z"
     }
   },
   {
@@ -11602,7 +11631,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:38.321Z"
+      "checkedAt": "2026-12-27T13:35:08.334Z"
     }
   },
   {
@@ -11631,7 +11660,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:39.385Z"
+      "checkedAt": "2026-12-27T13:35:08.741Z"
     }
   },
   {
@@ -11660,7 +11689,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:39.439Z"
+      "checkedAt": "2026-12-27T13:35:08.768Z"
     }
   },
   {
@@ -11691,7 +11720,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:39.578Z"
+      "checkedAt": "2026-12-27T13:35:08.842Z"
     }
   },
   {
@@ -11720,7 +11749,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:39.736Z"
+      "checkedAt": "2026-12-27T13:35:08.875Z"
     }
   },
   {
@@ -11746,7 +11775,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:39.793Z"
+      "checkedAt": "2026-12-27T13:35:08.921Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 66,
@@ -11779,7 +11808,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:43.247Z"
+      "checkedAt": "2026-12-27T13:35:12.215Z"
     }
   },
   {
@@ -11808,7 +11837,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:44.557Z"
+      "checkedAt": "2026-12-27T13:35:18.467Z"
     }
   },
   {
@@ -11838,7 +11867,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:44.619Z"
+      "checkedAt": "2026-12-27T13:35:18.517Z"
     }
   },
   {
@@ -11867,7 +11896,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:44.759Z"
+      "checkedAt": "2026-12-27T13:35:18.601Z"
     }
   },
   {
@@ -11896,7 +11925,7 @@
       "reachable": false,
       "linked": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-26T13:25:44.866Z"
+      "checkedAt": "2026-12-27T13:35:18.738Z"
     }
   },
   {
@@ -11925,7 +11954,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:45.163Z"
+      "checkedAt": "2026-12-27T13:35:18.965Z"
     }
   },
   {
@@ -11954,7 +11983,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:45.666Z"
+      "checkedAt": "2026-12-27T13:35:20.514Z"
     }
   },
   {
@@ -11983,7 +12012,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:46.596Z"
+      "checkedAt": "2026-12-27T13:35:21.412Z"
     }
   },
   {
@@ -12012,7 +12041,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:46.801Z"
+      "checkedAt": "2026-12-27T13:35:21.575Z"
     }
   },
   {
@@ -12042,7 +12071,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:48.215Z"
+      "checkedAt": "2026-12-27T13:35:22.781Z"
     }
   },
   {
@@ -12071,7 +12100,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:49.788Z"
+      "checkedAt": "2026-12-27T13:35:24.156Z"
     }
   },
   {
@@ -12101,7 +12130,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:50.165Z"
+      "checkedAt": "2026-12-27T13:35:24.431Z"
     }
   },
   {
@@ -12131,7 +12160,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:50.346Z"
+      "checkedAt": "2026-12-27T13:35:24.617Z"
     }
   },
   {
@@ -12160,7 +12189,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:50.459Z"
+      "checkedAt": "2026-12-27T13:35:24.707Z"
     }
   },
   {
@@ -12189,7 +12218,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:25:50.533Z"
+      "checkedAt": "2026-12-27T13:35:24.737Z"
     }
   },
   {
@@ -12218,7 +12247,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:50.849Z"
+      "checkedAt": "2026-12-27T13:35:25.001Z"
     }
   },
   {
@@ -12247,7 +12276,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:51.114Z"
+      "checkedAt": "2026-12-27T13:35:25.192Z"
     }
   },
   {
@@ -12276,7 +12305,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:51.374Z"
+      "checkedAt": "2026-12-27T13:35:25.351Z"
     }
   },
   {
@@ -12305,7 +12334,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:51.959Z"
+      "checkedAt": "2026-12-27T13:35:25.646Z"
     }
   },
   {
@@ -12335,7 +12364,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:53.533Z"
+      "checkedAt": "2026-12-27T13:35:27.066Z"
     }
   },
   {
@@ -12364,7 +12393,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:54.179Z"
+      "checkedAt": "2026-12-27T13:35:27.459Z"
     }
   },
   {
@@ -12393,36 +12422,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:54.773Z"
-    }
-  },
-  {
-    "url": "http://buffer.com/resources/free-instagram-tools",
-    "domain": "buffer.com",
-    "title": "24 Free Instagram Tools to Grow Your Following",
-    "snippet": "# 24 Free Instagram Tools to Help Grow Your Account in 2026\n## Key takeaways\n#### Jump to a section:\n* Instagram content creation tools\n* Instagram scheduling tools\n* Instagram analytics tools\n* Audience research and hashtag tools\n* Engagement and community management tools\n* Link-in-bio and microsite tools\n* Pick one or two tools to get started\n* FAQ about free Instagram tools\n* More Instagram resources",
-    "relevanceScore": 49,
-    "linkabilityScore": 81,
-    "editorialScore": 85,
-    "authorityScore": 65,
-    "spamRisk": 5,
-    "qualityScore": 70,
-    "status": "review",
-    "action": "discard-or-review",
-    "opportunityType": "resource-page",
-    "pitchAngle": "Offer InstaFetch as an additional free tool for readers who need to save supported public Instagram media.",
-    "directoryCandidate": false,
-    "discoveredAt": "2026-12-25T13:59:01.563Z",
-    "firstDiscoveredAt": "2026-12-19T12:25:04.866Z",
-    "lastSeenAt": "2026-12-25T13:59:01.563Z",
-    "queries": [
-      "Instagram tools resource page"
-    ],
-    "backlink": {
-      "reachable": true,
-      "linked": false,
-      "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:55.157Z"
+      "checkedAt": "2026-12-27T13:35:27.885Z"
     }
   },
   {
@@ -12451,7 +12451,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:56.434Z"
+      "checkedAt": "2026-12-27T13:35:28.008Z"
     }
   },
   {
@@ -12480,7 +12480,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:56.566Z"
+      "checkedAt": "2026-12-27T13:35:28.309Z"
     }
   },
   {
@@ -12510,7 +12510,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:57.409Z"
+      "checkedAt": "2026-12-27T13:35:29.014Z"
     }
   },
   {
@@ -12539,7 +12539,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:57.677Z"
+      "checkedAt": "2026-12-27T13:35:29.164Z"
     }
   },
   {
@@ -12569,7 +12569,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:57.812Z"
+      "checkedAt": "2026-12-27T13:35:29.190Z"
     }
   },
   {
@@ -12595,7 +12595,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:25:59.646Z"
+      "checkedAt": "2026-12-27T13:35:30.516Z"
     },
     "linkabilityScore": 81,
     "authorityScore": 55,
@@ -12627,7 +12627,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:00.770Z"
+      "checkedAt": "2026-12-27T13:35:31.290Z"
     }
   },
   {
@@ -12656,7 +12656,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:01.747Z"
+      "checkedAt": "2026-12-27T13:35:32.946Z"
     }
   },
   {
@@ -12681,7 +12681,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:01.861Z"
+      "checkedAt": "2026-12-27T13:35:33.023Z"
     },
     "linkabilityScore": 81,
     "authorityScore": 55,
@@ -12716,7 +12716,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:02.506Z"
+      "checkedAt": "2026-12-27T13:35:33.608Z"
     }
   },
   {
@@ -12745,7 +12745,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:02.719Z"
+      "checkedAt": "2026-12-27T13:35:33.732Z"
     }
   },
   {
@@ -12774,7 +12774,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:04.225Z"
+      "checkedAt": "2026-12-27T13:35:35.910Z"
     }
   },
   {
@@ -12803,7 +12803,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:04.630Z"
+      "checkedAt": "2026-12-27T13:35:36.301Z"
     }
   },
   {
@@ -12832,7 +12832,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:04.913Z"
+      "checkedAt": "2026-12-27T13:35:36.429Z"
     }
   },
   {
@@ -12861,7 +12861,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:05.118Z"
+      "checkedAt": "2026-12-27T13:35:36.598Z"
     }
   },
   {
@@ -12890,7 +12890,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:06.137Z"
+      "checkedAt": "2026-12-27T13:35:37.303Z"
     }
   },
   {
@@ -12919,7 +12919,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:06.185Z"
+      "checkedAt": "2026-12-27T13:35:37.337Z"
     }
   },
   {
@@ -12948,7 +12948,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:06.875Z"
+      "checkedAt": "2026-12-27T13:35:38.006Z"
     }
   },
   {
@@ -12977,7 +12977,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:07.831Z"
+      "checkedAt": "2026-12-27T13:35:38.502Z"
     }
   },
   {
@@ -13006,7 +13006,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:08.677Z"
+      "checkedAt": "2026-12-27T13:35:38.785Z"
     }
   },
   {
@@ -13035,7 +13035,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:08.842Z"
+      "checkedAt": "2026-12-27T13:35:38.939Z"
     }
   },
   {
@@ -13064,7 +13064,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:09.069Z"
+      "checkedAt": "2026-12-27T13:35:39.102Z"
     }
   },
   {
@@ -13093,7 +13093,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:09.675Z"
+      "checkedAt": "2026-12-27T13:35:39.541Z"
     }
   },
   {
@@ -13122,7 +13122,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:09.951Z"
+      "checkedAt": "2026-12-27T13:35:39.708Z"
     }
   },
   {
@@ -13151,7 +13151,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 404,
-      "checkedAt": "2026-12-26T13:26:11.528Z"
+      "checkedAt": "2026-12-27T13:35:40.577Z"
     }
   },
   {
@@ -13180,7 +13180,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:12.109Z"
+      "checkedAt": "2026-12-27T13:35:40.935Z"
     }
   },
   {
@@ -13209,7 +13209,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:14.634Z"
+      "checkedAt": "2026-12-27T13:35:42.946Z"
     }
   },
   {
@@ -13238,7 +13238,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:15.490Z"
+      "checkedAt": "2026-12-27T13:35:43.872Z"
     }
   },
   {
@@ -13267,7 +13267,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:15.897Z"
+      "checkedAt": "2026-12-27T13:35:44.269Z"
     }
   },
   {
@@ -13296,7 +13296,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:16.486Z"
+      "checkedAt": "2026-12-27T13:35:44.835Z"
     }
   },
   {
@@ -13325,7 +13325,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:16.676Z"
+      "checkedAt": "2026-12-27T13:35:45.010Z"
     }
   },
   {
@@ -13354,7 +13354,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 429,
-      "checkedAt": "2026-12-26T13:26:17.218Z"
+      "checkedAt": "2026-12-27T13:35:45.495Z"
     }
   },
   {
@@ -13383,7 +13383,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:17.349Z"
+      "checkedAt": "2026-12-27T13:35:45.554Z"
     }
   },
   {
@@ -13412,7 +13412,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:20.516Z"
+      "checkedAt": "2026-12-27T13:35:47.419Z"
     }
   },
   {
@@ -13441,7 +13441,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:20.592Z"
+      "checkedAt": "2026-12-27T13:35:47.475Z"
     }
   },
   {
@@ -13470,7 +13470,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 404,
-      "checkedAt": "2026-12-26T13:26:20.922Z"
+      "checkedAt": "2026-12-27T13:35:47.828Z"
     }
   },
   {
@@ -13499,7 +13499,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:21.075Z"
+      "checkedAt": "2026-12-27T13:35:47.927Z"
     }
   },
   {
@@ -13528,7 +13528,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:22.078Z"
+      "checkedAt": "2026-12-27T13:35:48.552Z"
     }
   },
   {
@@ -13557,7 +13557,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:22.233Z"
+      "checkedAt": "2026-12-27T13:35:48.628Z"
     }
   },
   {
@@ -13586,7 +13586,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:22.561Z"
+      "checkedAt": "2026-12-27T13:35:48.866Z"
     }
   },
   {
@@ -13615,7 +13615,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:22.928Z"
+      "checkedAt": "2026-12-27T13:35:49.145Z"
     }
   },
   {
@@ -13644,7 +13644,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:22.959Z"
+      "checkedAt": "2026-12-27T13:35:49.163Z"
     }
   },
   {
@@ -13673,7 +13673,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:23.098Z"
+      "checkedAt": "2026-12-27T13:35:49.260Z"
     }
   },
   {
@@ -13702,7 +13702,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:23.446Z"
+      "checkedAt": "2026-12-27T13:35:49.483Z"
     }
   },
   {
@@ -13731,7 +13731,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:23.877Z"
+      "checkedAt": "2026-12-27T13:35:49.592Z"
     }
   },
   {
@@ -13762,7 +13762,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:24.478Z"
+      "checkedAt": "2026-12-27T13:35:49.666Z"
     }
   },
   {
@@ -13791,7 +13791,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:24.946Z"
+      "checkedAt": "2026-12-27T13:35:49.881Z"
     }
   },
   {
@@ -13820,7 +13820,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:25.471Z"
+      "checkedAt": "2026-12-27T13:35:50.180Z"
     }
   },
   {
@@ -13849,7 +13849,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:26.548Z"
+      "checkedAt": "2026-12-27T13:35:50.902Z"
     }
   },
   {
@@ -13878,7 +13878,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:26.894Z"
+      "checkedAt": "2026-12-27T13:35:52.014Z"
     }
   },
   {
@@ -13907,7 +13907,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:27.103Z"
+      "checkedAt": "2026-12-27T13:35:52.206Z"
     }
   },
   {
@@ -13936,7 +13936,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:27.564Z"
+      "checkedAt": "2026-12-27T13:35:52.640Z"
     }
   },
   {
@@ -13965,7 +13965,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:27.997Z"
+      "checkedAt": "2026-12-27T13:35:52.992Z"
     }
   },
   {
@@ -13994,7 +13994,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:28.872Z"
+      "checkedAt": "2026-12-27T13:35:53.293Z"
     }
   },
   {
@@ -14023,7 +14023,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:29.155Z"
+      "checkedAt": "2026-12-27T13:35:53.633Z"
     }
   },
   {
@@ -14052,7 +14052,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:29.433Z"
+      "checkedAt": "2026-12-27T13:35:53.794Z"
     }
   },
   {
@@ -14081,7 +14081,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:29.649Z"
+      "checkedAt": "2026-12-27T13:35:53.976Z"
     }
   },
   {
@@ -14110,7 +14110,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:29.970Z"
+      "checkedAt": "2026-12-27T13:35:54.572Z"
     }
   },
   {
@@ -14139,7 +14139,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:31.234Z"
+      "checkedAt": "2026-12-27T13:35:55.148Z"
     }
   },
   {
@@ -14168,7 +14168,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:32.256Z"
+      "checkedAt": "2026-12-27T13:35:55.783Z"
     }
   },
   {
@@ -14197,7 +14197,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:32.784Z"
+      "checkedAt": "2026-12-27T13:35:56.159Z"
     }
   },
   {
@@ -14226,7 +14226,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:33.294Z"
+      "checkedAt": "2026-12-27T13:35:56.474Z"
     }
   },
   {
@@ -14245,9 +14245,9 @@
     "opportunityType": "editorial-mention",
     "pitchAngle": "Offer InstaFetch as a relevant example where the article already discusses Instagram download workflows.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:31.946Z",
+    "discoveredAt": "2026-12-27T13:30:42.073Z",
     "firstDiscoveredAt": "2026-12-18T12:57:06.556Z",
-    "lastSeenAt": "2026-12-26T13:20:31.946Z",
+    "lastSeenAt": "2026-12-27T13:30:42.073Z",
     "queries": [
       "Instagram downloader tools"
     ],
@@ -14255,7 +14255,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 410,
-      "checkedAt": "2026-12-26T13:26:33.982Z"
+      "checkedAt": "2026-12-27T13:35:57.026Z"
     }
   },
   {
@@ -14274,9 +14274,9 @@
     "opportunityType": "editorial-mention",
     "pitchAngle": "Offer InstaFetch as a relevant example where the article already discusses Instagram download workflows.",
     "directoryCandidate": false,
-    "discoveredAt": "2026-12-26T13:20:37.069Z",
+    "discoveredAt": "2026-12-27T13:30:46.734Z",
     "firstDiscoveredAt": "2026-12-18T12:57:12.019Z",
-    "lastSeenAt": "2026-12-26T13:20:37.069Z",
+    "lastSeenAt": "2026-12-27T13:30:46.734Z",
     "queries": [
       "how to download Instagram Reels"
     ],
@@ -14284,7 +14284,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:34.567Z"
+      "checkedAt": "2026-12-27T13:35:57.480Z"
     }
   },
   {
@@ -14303,9 +14303,9 @@
     "opportunityType": "directory-submission",
     "pitchAngle": "Submit InstaFetch only if the directory has a genuine editorial or curated listing process and the tool is relevant to its category.",
     "directoryCandidate": true,
-    "discoveredAt": "2026-12-26T13:20:39.041Z",
+    "discoveredAt": "2026-12-27T13:30:48.656Z",
     "firstDiscoveredAt": "2026-12-20T12:31:50.604Z",
-    "lastSeenAt": "2026-12-26T13:20:39.041Z",
+    "lastSeenAt": "2026-12-27T13:30:48.656Z",
     "queries": [
       "Instagram tools directory submit"
     ],
@@ -14313,7 +14313,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:35.305Z"
+      "checkedAt": "2026-12-27T13:35:58.004Z"
     }
   },
   {
@@ -14342,7 +14342,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:35.413Z"
+      "checkedAt": "2026-12-27T13:35:58.079Z"
     }
   },
   {
@@ -14371,7 +14371,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:35.755Z"
+      "checkedAt": "2026-12-27T13:35:58.212Z"
     }
   },
   {
@@ -14400,7 +14400,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:36.008Z"
+      "checkedAt": "2026-12-27T13:35:58.384Z"
     }
   },
   {
@@ -14429,7 +14429,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:36.212Z"
+      "checkedAt": "2026-12-27T13:35:58.593Z"
     }
   },
   {
@@ -14455,7 +14455,7 @@
       "reachable": false,
       "linked": false,
       "httpStatus": 403,
-      "checkedAt": "2026-12-26T13:26:36.289Z"
+      "checkedAt": "2026-12-27T13:35:58.656Z"
     },
     "directoryCandidate": false,
     "linkabilityScore": 71,
@@ -14488,7 +14488,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:36.544Z"
+      "checkedAt": "2026-12-27T13:35:58.855Z"
     }
   },
   {
@@ -14517,7 +14517,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:36.864Z"
+      "checkedAt": "2026-12-27T13:35:59.024Z"
     }
   },
   {
@@ -14546,7 +14546,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:37.201Z"
+      "checkedAt": "2026-12-27T13:35:59.118Z"
     }
   },
   {
@@ -14575,7 +14575,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:39.059Z"
+      "checkedAt": "2026-12-27T13:36:00.871Z"
     }
   },
   {
@@ -14604,7 +14604,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:39.151Z"
+      "checkedAt": "2026-12-27T13:36:00.937Z"
     }
   },
   {
@@ -14633,7 +14633,7 @@
       "reachable": true,
       "linked": false,
       "httpStatus": 200,
-      "checkedAt": "2026-12-26T13:26:39.990Z"
+      "checkedAt": "2026-12-27T13:36:01.658Z"
     }
   }
 ]

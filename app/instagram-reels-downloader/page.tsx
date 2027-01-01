@@ -21,9 +21,21 @@ const structuredData = { "@context": "https://schema.org", "@graph": [
 ] };
 
 export const metadata: Metadata = {
-  title: "Instagram Reels Downloader — Download Instagram Reels",
-  description: "Use InstaFetch to check supported public Instagram Reels and learn about portrait video, audio, availability, and responsible reuse.",
-  alternates: { canonical: `${siteUrl}/instagram-reels-downloader` },
+  title: "Instagram Reels Downloader – Save Public Reels Online",
+  description: "Save supported public Instagram Reels with InstaFetch. Paste a Reel link, review the available video and download it in your browser without entering Instagram credentials.",
+  alternates: { canonical: "https://www.instafetch.app/instagram-reels-downloader" },
+  openGraph: {
+    title: "Instagram Reels Downloader – Save Public Reels Online",
+    description: "Save supported public Instagram Reels with InstaFetch. Paste a Reel link, review the available video and download it in your browser without entering Instagram credentials.",
+    url: "https://www.instafetch.app/instagram-reels-downloader",
+    siteName: "InstaFetch",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Instagram Reels Downloader – Save Public Reels Online",
+    description: "Save supported public Instagram Reels with InstaFetch. Paste a Reel link, review the available video and download it in your browser without entering Instagram credentials.",
+  },
 };
 
 export default function InstagramReelsDownloaderPage() {

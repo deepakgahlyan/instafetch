@@ -21,9 +21,21 @@ const structuredData = { "@context": "https://schema.org", "@graph": [
 ] };
 
 export const metadata: Metadata = {
-  title: "Instagram Photo Downloader — Download Instagram Photos",
-  description: "Use InstaFetch to check supported public Instagram photos and carousels, learn about image quality and availability, and save available media.",
-  alternates: { canonical: `${siteUrl}/instagram-photo-downloader` },
+  title: "Instagram Photo Downloader – Save Photos & Carousels",
+  description: "Download supported public Instagram photos and carousel images with InstaFetch. Paste a post link, review the available images and save them in your browser without logging in.",
+  alternates: { canonical: "https://www.instafetch.app/instagram-photo-downloader" },
+  openGraph: {
+    title: "Instagram Photo Downloader – Save Photos & Carousels",
+    description: "Download supported public Instagram photos and carousel images with InstaFetch. Paste a post link, review the available images and save them in your browser without logging in.",
+    url: "https://www.instafetch.app/instagram-photo-downloader",
+    siteName: "InstaFetch",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Instagram Photo Downloader – Save Photos & Carousels",
+    description: "Download supported public Instagram photos and carousel images with InstaFetch. Paste a post link, review the available images and save them in your browser without logging in.",
+  },
 };
 
 export default function InstagramPhotoDownloaderPage() {

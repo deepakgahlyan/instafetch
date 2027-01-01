@@ -13,13 +13,12 @@ import Footer from "@/components/footer/Footer";
 const siteUrl = "https://www.instafetch.app";
 
 export const metadata: Metadata = {
-  title: "InstaFetch — Fast Instagram Video, Reel & Photo Downloader",
-  description:
-    "InstaFetch is a browser-based downloader for supported public Instagram videos, Reels, photos, and carousels, with practical guides about media quality, availability, and responsible use.",
+  title: "InstaFetch — Instagram Downloader for Videos, Reels & Photos",
+  description: "Download supported public Instagram videos, Reels, photos and carousel media online with InstaFetch. No Instagram password required. Free browser-based tool.",
   alternates: { canonical: siteUrl },
   openGraph: {
-    title: "InstaFetch — Instagram Downloader",
-    description: "A fast browser-based way to check supported public Instagram media, plus practical guides for using saved files responsibly.",
+    title: "InstaFetch — Instagram Downloader for Videos, Reels & Photos",
+    description: "Download supported public Instagram videos, Reels, photos and carousel media online with InstaFetch. No Instagram password required. Free browser-based tool.",
     url: siteUrl,
     siteName: "InstaFetch",
     type: "website",

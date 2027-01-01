@@ -9,17 +9,20 @@ import HighValueResource from "@/components/content/HighValueResource";
 const siteUrl = "https://www.instafetch.app";
 
 export const metadata: Metadata = {
-  title: "Instagram Downloader — Videos, Reels & Photos",
-  description:
-    "Use InstaFetch to check supported public Instagram videos, Reels, photos, and carousel media in a browser-based workflow. Learn about quality, availability, and responsible use.",
-  alternates: { canonical: `${siteUrl}/instagram-downloader` },
+  title: "Instagram Downloader for Videos, Reels & Photos",
+  description: "Download supported public Instagram videos, Reels, photos and carousel posts with InstaFetch. Paste a post link, review available media and save it without an Instagram login.",
+  alternates: { canonical: "https://www.instafetch.app/instagram-downloader" },
   openGraph: {
-    title: "Instagram Downloader | InstaFetch",
-    description:
-      "A browser-based Instagram downloader with practical guides for supported public videos, Reels, photos, and carousels.",
-    url: `${siteUrl}/instagram-downloader`,
+    title: "Instagram Downloader for Videos, Reels & Photos",
+    description: "Download supported public Instagram videos, Reels, photos and carousel posts with InstaFetch. Paste a post link, review available media and save it without an Instagram login.",
+    url: "https://www.instafetch.app/instagram-downloader",
     siteName: "InstaFetch",
     type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Instagram Downloader for Videos, Reels & Photos",
+    description: "Download supported public Instagram videos, Reels, photos and carousel posts with InstaFetch. Paste a post link, review available media and save it without an Instagram login.",
   },
 };
 

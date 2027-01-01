@@ -21,9 +21,21 @@ const structuredData = { "@context": "https://schema.org", "@graph": [
 ] };
 
 export const metadata: Metadata = {
-  title: "Instagram Video Downloader — Download Instagram Videos",
-  description: "Use InstaFetch to check supported public Instagram videos, understand video quality and browser behavior, and download available media.",
-  alternates: { canonical: `${siteUrl}/instagram-video-downloader` },
+  title: "Instagram Video Downloader – Save Public Videos Online",
+  description: "Download supported public Instagram videos online with InstaFetch. Paste a video post link, check the available file and save it in your browser—no Instagram password needed.",
+  alternates: { canonical: "https://www.instafetch.app/instagram-video-downloader" },
+  openGraph: {
+    title: "Instagram Video Downloader – Save Public Videos Online",
+    description: "Download supported public Instagram videos online with InstaFetch. Paste a video post link, check the available file and save it in your browser—no Instagram password needed.",
+    url: "https://www.instafetch.app/instagram-video-downloader",
+    siteName: "InstaFetch",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Instagram Video Downloader – Save Public Videos Online",
+    description: "Download supported public Instagram videos online with InstaFetch. Paste a video post link, check the available file and save it in your browser—no Instagram password needed.",
+  },
 };
 
 export default function InstagramVideoDownloaderPage() {
